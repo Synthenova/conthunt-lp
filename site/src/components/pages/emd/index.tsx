@@ -16,6 +16,7 @@ import { DISCLAIMER, ENTITY_CHAIN, PICK, emdFaqQuestion, type EmdPage } from "@/
 import { ArrowRight } from "lucide-react";
 import { EntryCard, ToolCard } from "./cards";
 import { EmdClose } from "./close";
+import { YouTubeChannelFinderTool, type YoutubeFinderChannel } from "./youtube-channel-finder-tool";
 
 function Heading({ h1 }: { h1: string }) {
   const words = h1.split(" ");
@@ -42,11 +43,15 @@ export function EmdView({
   opened,
   href,
   onDomain,
+  youtubeChannels,
+  snapshotDate,
 }: {
   page: EmdPage;
   opened: string;
   onDomain: boolean;
   href: (path: string) => string;
+  youtubeChannels?: YoutubeFinderChannel[];
+  snapshotDate?: string;
 }) {
   const copy = libraryFor(page);
   const question = emdFaqQuestion(page);
@@ -76,6 +81,19 @@ export function EmdView({
           Get started <ArrowRight className="size-4" />
         </Button>
       </Section>
+
+      {page.slug === "youtubechannelfinder" && youtubeChannels && youtubeChannels.length > 0 && (
+        <Section sectionKey="emd-finder-tool" padding="tight">
+          <SectionHeader
+            label="Interactive tool"
+            title="Find YouTube"
+            muted="channels."
+            sub="Filter indexed breakout YouTube channels by niche, handle, or median views — or launch a live YouTube channel filter query."
+            reveal={false}
+          />
+          <YouTubeChannelFinderTool channels={youtubeChannels} snapshotDate={snapshotDate ?? opened} />
+        </Section>
+      )}
 
       <Section sectionKey="emd-how" padding="tight">
         <SectionHeader index={1} total={5} label="The directory" title="How to use" muted="this directory." sub={copy.howTo} reveal={false} />

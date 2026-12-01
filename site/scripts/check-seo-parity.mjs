@@ -149,7 +149,7 @@ async function checkUrl(baseUrl) {
   }
 
   const blogDir = path.join(siteDir, "content/blog");
-  const expectedPosts = fs.readdirSync(blogDir).filter((f) => f.endsWith(".md")).length;
+  const expectedPosts = fs.readdirSync(blogDir).filter((f) => f.endsWith(".md") && f.toLowerCase() !== "readme.md").length;
   if (!resourcesMdRes.ok) fail(`/resources.md returned ${resourcesMdRes.status}`);
   else {
     const md = await resourcesMdRes.text();
