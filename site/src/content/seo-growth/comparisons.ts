@@ -55,7 +55,7 @@ export const COMPARISONS_UPDATED = "2026-11-24" as const;
 export const COMPARISONS_HUB: ComparisonsHubCopy = {
   seoTitle: "Compare Short-Form Video Research Tools (2026) | ContHunt",
   metaDescription:
-    "Side-by-side 2026 comparisons of ContHunt, Shortimize, Virlo, Kalodata, Sandcastles, 1of10, FastMoss, Shoplus, vidIQ, and Exolyt — verified pricing, platform coverage, and MCP access.",
+    "Side-by-side 2026 comparisons of ContHunt, Shortimize, Virlo, Kalodata, 1of10, FastMoss, vidIQ, and Exolyt — verified pricing, coverage, and MCP.",
   eyebrow: "Tool Comparisons · Updated Nov 2026",
   h1: "Honest comparisons of short-form video intelligence tools.",
   subtitle:
@@ -90,7 +90,7 @@ export const COMPARISON_PAGES: readonly ComparisonPageSpec[] = [
     rightName: "Virlo",
     seoTitle: "Shortimize vs Virlo (2026): Pricing & Features | ContHunt",
     metaDescription:
-      "Compare Shortimize ($99/mo) vs Virlo ($49/mo) vs ContHunt ($25/mo yearly) across TikTok, Reels, and Shorts tracking, trend discovery, creator payouts, and MCP access.",
+      "Compare Shortimize ($99/mo), Virlo ($49/mo), and ContHunt ($25/mo yearly) for TikTok, Reels, and Shorts tracking, trend discovery, and MCP access.",
     h1: "Shortimize vs Virlo (2026): tracking dashboards vs trend agents.",
     verdictSummary:
       "Shortimize is stronger if you manage a fleet of UGC or brand accounts and need centralized performance dashboards, product analytics integrations (PostHog, Mixpanel, Amplitude), and automated creator payouts via Contra. Virlo is stronger if you want niche trend listening, Meta Ads coverage, and credit-based 24/7 research agents at a lower starting price ($49/mo vs $99/mo). If you want multi-platform discovery, Deep Search, saved boards, and hosted MCP included without add-on fees starting at $25/mo yearly ($29/mo monthly), ContHunt fills the gap.",
@@ -173,7 +173,7 @@ export const COMPARISON_PAGES: readonly ComparisonPageSpec[] = [
     rightName: "Shortimize",
     seoTitle: "ContHunt vs Shortimize (2026): Pricing & MCP Compared",
     metaDescription:
-      "Detailed 2026 comparison of ContHunt ($25/mo yearly) vs Shortimize ($99/mo): pre-production research, Deep Search, account tracking, Contra payouts, and MCP add-on costs.",
+      "Compare ContHunt ($25/mo yearly) vs Shortimize ($99/mo): Deep Search, account tracking, Contra payouts, and hosted MCP pricing in 2026.",
     h1: "ContHunt vs Shortimize (2026): research intelligence vs fleet tracking.",
     verdictSummary:
       "Choose ContHunt if your priority is discovering breakout topics across TikTok, Reels, and Shorts, analyzing hooks with Deep Search, organizing swipe-file boards, and connecting Claude, Cursor, or Codex via included hosted MCP from $25/mo yearly ($29/mo monthly). Choose Shortimize if your primary job is tracking unlimited owned/UGC creator accounts, refreshing dashboards every 1–24 hours, piping metrics into Mixpanel/PostHog, and paying creators via Contra.",
@@ -422,7 +422,7 @@ export const COMPARISON_PAGES: readonly ComparisonPageSpec[] = [
     rightName: "Sandcastles.ai",
     seoTitle: "ContHunt vs Sandcastles.ai (2026): Research & MCP",
     metaDescription:
-      "Compare ContHunt ($25/mo yearly) vs Sandcastles.ai ($49/mo) across TikTok, Instagram Reels, and YouTube Shorts research, scriptwriting, credit allowances, and MCP access.",
+      "Compare ContHunt ($25/mo yearly) vs Sandcastles.ai ($49/mo) across TikTok, Reels, and Shorts research, scripting, credit limits, and MCP access.",
     h1: "ContHunt vs Sandcastles.ai (2026): evidence-first research vs AI script studio.",
     verdictSummary:
       "Both ContHunt and Sandcastles.ai cover TikTok, Instagram Reels, and YouTube Shorts and both offer MCP connectors. Sandcastles.ai leans heavily into guided AI scriptwriting, competitor watchlists (up to 150 tracked accounts on Pro), and agency guest workspaces on its Titan tier. ContHunt leans into broader discovery volume, visual swipe-file boards, SQL querying over saved evidence, multi-video Deep Search, and lower entry pricing ($25/mo yearly vs $49/mo monthly / $39/mo yearly) with a 7-day free trial.",
@@ -505,7 +505,7 @@ export const COMPARISON_PAGES: readonly ComparisonPageSpec[] = [
     rightName: "1of10",
     seoTitle: "ContHunt vs 1of10 (2026): Short-Form vs YouTube",
     metaDescription:
-      "Compare ContHunt vs 1of10 in 2026: TikTok, Reels & Shorts Deep Search and MCP ($25/mo yearly) vs YouTube outlier search, AI thumbnail generation, and packaging ($19–$89/mo).",
+      "Compare ContHunt ($25/mo yearly) vs 1of10 ($19–$89/mo): TikTok, Reels & Shorts Deep Search and MCP vs YouTube outlier search and thumbnails.",
     h1: "ContHunt vs 1of10 (2026): 3-platform short-form vs YouTube packaging.",
     verdictSummary:
       "1of10 is purpose-built for YouTube creators optimizing long-form ideas, outlier titles, and AI-generated thumbnails — with a free tier and a $19/mo Basic plan. ContHunt is purpose-built for cross-platform short-form video intelligence across TikTok, Instagram Reels, and YouTube Shorts, with Deep Search, visual swipe-file boards, and hosted MCP included starting at $25/mo yearly (whereas 1of10 reserves MCP & API access for its $89/mo Pro tier).",
@@ -588,7 +588,7 @@ export const COMPARISON_PAGES: readonly ComparisonPageSpec[] = [
     rightName: "FastMoss",
     seoTitle: "Kalodata vs FastMoss (2026): TikTok Shop Comparison",
     metaDescription:
-      "Compare Kalodata vs FastMoss in 2026: US and global TikTok Shop pricing, 90-day vs 1,200+ day history, affiliate data, and where ContHunt fits for Reels & Shorts.",
+      "Compare Kalodata vs FastMoss in 2026: US and global TikTok Shop pricing, history depth, affiliate data, and where ContHunt fits for Reels & Shorts.",
     h1: "Kalodata vs FastMoss (2026): two TikTok Shop leaders compared.",
     verdictSummary:
       "Kalodata and FastMoss are the two main TikTok Shop analytics platforms. Kalodata is often favored for clean US/regional workflows, creator contact exports on Professional, and fast daily SKU/livestream checks (US Starter $59.90/mo; UK/EU $45.90/mo). FastMoss stands out for deep multi-year historical data (up to 1,200–1,500+ days on Ultimate), 20-market global memberships ($69–$159/mo), and introductory first-month discounts (US Basic $29 first month, then $49/mo). Neither covers Instagram Reels or YouTube Shorts — which is where ContHunt complements both.",
@@ -671,7 +671,7 @@ export const COMPARISON_PAGES: readonly ComparisonPageSpec[] = [
     rightName: "Shoplus",
     seoTitle: "Kalodata vs Shoplus (2026): Pricing & Alternatives",
     metaDescription:
-      "Compare Kalodata vs Shoplus in 2026 — including verified pricing tiers, the August 2026 Shoplus service-status notice, and when to choose ContHunt for cross-platform creative research.",
+      "Compare Kalodata vs Shoplus in 2026: verified pricing tiers, the August 2026 Shoplus status notice, and cross-platform creative research alternatives.",
     h1: "Kalodata vs Shoplus (2026): pricing, features, and service status check.",
     verdictSummary:
       "Kalodata is the safer active choice between the two for dedicated TikTok Shop analytics in late 2026: it offers a 7-day no-card trial, clear regional tiers (US Starter $59.90/mo; UK/EU $45.90/mo), and active product/livestream coverage. Shoplus historically competed at $49–$99/mo with a strict no-refund policy and 1-day trial, and multiple industry trackers reported operational shutdown notices for Shoplus in August 2026 — so verify live service availability before paying. For cross-platform TikTok, Reels, and Shorts creative research (outside TikTok Shop GMV), ContHunt starts at $25/mo yearly.",
@@ -754,7 +754,7 @@ export const COMPARISON_PAGES: readonly ComparisonPageSpec[] = [
     rightName: "1of10",
     seoTitle: "vidIQ vs 1of10 (2026): YouTube Outliers & Pricing",
     metaDescription:
-      "Compare vidIQ ($0–$49/mo) vs 1of10 ($0–$89/mo) vs ContHunt ($25/mo yearly) for YouTube keyword SEO, outlier packaging, AI thumbnails, Shorts research, and MCP access.",
+      "Compare vidIQ, 1of10, and ContHunt ($25/mo yearly) for YouTube keyword SEO, outlier packaging, AI thumbnails, Shorts research, and MCP access.",
     h1: "vidIQ vs 1of10 (2026): all-in-one YouTube suite vs outlier packaging.",
     verdictSummary:
       "vidIQ is the better all-in-one YouTube growth suite for solo creators who want browser-extension stats, keyword SEO, AI Coach, clipping, Instagram Reels additions, and generous AI credits at $19/mo (Boost) or $49/mo (Max), with vidIQ MCP available even on Free. 1of10 is stronger if your main workflow is spotting pure YouTube outlier topics and rapidly iterating high-CTR thumbnails and titles (Basic $19/mo; Pro $89/mo adds MCP/API). Neither gives you full cross-platform TikTok + Reels + Shorts Deep Search — which is where ContHunt fits.",
@@ -837,7 +837,7 @@ export const COMPARISON_PAGES: readonly ComparisonPageSpec[] = [
     rightName: "Shortimize",
     seoTitle: "Exolyt vs Shortimize (2026): TikTok vs Multi-Platform",
     metaDescription:
-      "Compare Exolyt ($330–$950/mo) vs Shortimize ($99–$249/mo) vs ContHunt ($25–$119/mo yearly) for TikTok social listening, cross-platform Reels & Shorts tracking, and MCP.",
+      "Compare Exolyt ($330+/mo), Shortimize ($99/mo), and ContHunt ($25/mo yearly) for TikTok social listening, cross-platform tracking, and hosted MCP.",
     h1: "Exolyt vs Shortimize (2026): enterprise TikTok listening vs cross-platform tracking.",
     verdictSummary:
       "Exolyt is a B2B TikTok-only social intelligence suite priced for enterprise brands and research teams ($330–$400/mo Essentials; $790–$950/mo Advanced in USD, up to 10 seats per workspace), excelling at comment sentiment analysis, demographic breakdowns, hashtag/sound social listening, and massive CSV exports. Shortimize starts far lower ($99/mo Launch; $249/mo Scale), covers TikTok + Instagram Reels + YouTube Shorts, tracks unlimited accounts, and automates creator payouts via Contra. For pre-production hook research, Deep Search, and included MCP across all 3 platforms from $25/mo yearly, ContHunt is the leanest option.",

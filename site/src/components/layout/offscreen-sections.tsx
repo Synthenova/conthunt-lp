@@ -222,11 +222,13 @@ export function OffscreenSections() {
       });
     };
 
-    const events = ["scroll", "wheel", "touchstart", "keydown"] as const;
+    const events = ["scroll", "wheel", "pointermove", "keydown"] as const;
     let started = false;
+    let fallbackTimer = 0;
     const start = () => {
       if (started) return;
       started = true;
+      window.clearTimeout(fallbackTimer);
       events.forEach((type) => window.removeEventListener(type, start));
       prefetchIslandCode();
       idleId = idle(step);
@@ -267,13 +269,17 @@ export function OffscreenSections() {
       if (wait) wait.then(land);
       else land();
       start();
-    } else events.forEach((type) => window.addEventListener(type, start, { passive: true }));
+    } else {
+      events.forEach((type) => window.addEventListener(type, start, { passive: true }));
+      fallbackTimer = window.setTimeout(start, 1500);
+    }
 
     return () => {
       disposed = true;
       listeners.delete(onIsland);
       ro.disconnect();
       window.clearTimeout(refreshTimer);
+      window.clearTimeout(fallbackTimer);
       cancelIdle(idleId);
       cancelAnimationFrame(rafId);
       events.forEach((type) => window.removeEventListener(type, start));

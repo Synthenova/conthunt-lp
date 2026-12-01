@@ -1,7 +1,7 @@
 ---
 title: "UGC & Short-Form Ad Research Tools (2026): Ad Libraries vs. Organic Outliers"
 slug: ugc-ad-research-tools
-seoTitle: "UGC & Ad Research Tools (2026): Foreplay, Minea & Organic Outliers"
+seoTitle: "UGC & Ad Research Tools (2026): Foreplay, Minea & More"
 excerpt: "Compare Meta Ad Library, Foreplay, Minea, Atria, and ContHunt for UGC creative research — plus how to separate a weak 3-second hook from a broken landing page."
 date: 2026-11-23
 updated: 2026-11-23

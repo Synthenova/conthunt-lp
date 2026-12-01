@@ -15,10 +15,10 @@
 import { cache } from "react";
 import nicheMetaJson from "@/content/viral-now/niches.json";
 import seedJson from "@/content/viral-now/seed.json";
-import { coerceSeed, fetchNicheVideos } from "./api";
+import { coerceSeed, fetchLiveNiches, fetchNicheVideos } from "./api";
 import { BOARD_SIZE } from "./ranking";
 import type { ViralNowNiche, ViralNowNicheMeta, ViralNowSource } from "./types";
-import { encodeVideos, nicheShell, WIRE_VERSION, type SeedChunk, type WireNiches } from "./wire";
+import { EAGER_ROWS, encodeVideos, nicheShell, WIRE_VERSION, type SeedChunk, type WireNiches } from "./wire";
 
 export interface ViralNowData {
   niches: ViralNowNiche[];
@@ -111,6 +111,58 @@ export function loadViralNowInitial(activeSlug: string | null = null, board: Vir
     niches: data.niches.map((niche) => {
       if (board && niche.slug === activeSlug && niche.slug === board.slug && board.videos.length > 0) {
         return { ...board, video_count: board.videos.length };
+      }
+      return {
+        ...nicheShell(niche),
+        summary: undefined,
+        week_of: null,
+        video_count: BOARD_SIZE,
+      };
+    }),
+    wire: {},
+    seedVersion: `${WIRE_VERSION}-${data.generatedAt}`,
+  };
+}
+
+const INDEX_EAGER_VIDEOS = 10;
+
+/**
+ * First-paint data for `/viral-now` (ISR). Populates the first EAGER_ROWS rows from live boards
+ * (falling back to the bundled snapshot) so row 0 posters paint in initial HTML without waiting
+ * for a client-side API round trip. Remaining rows stay as shells until the client fills them.
+ */
+export async function loadViralNowIndexInitial(): Promise<ViralNowInitial> {
+  const data = loadViralNowData();
+  let liveBySlug = new Map<string, ViralNowNiche>();
+  try {
+    const live = await fetchLiveNiches({
+      revalidate: 3600,
+      timeoutMs: 4_000,
+      metas: NICHE_METAS,
+    });
+    liveBySlug = new Map(live.filter((n) => n.videos.length > 0).map((n) => [n.slug, n] as const));
+  } catch {
+    // Fall back to the bundled snapshot for eager rows when the API is unreachable at build/ISR time.
+  }
+
+  return {
+    ...data,
+    niches: data.niches.map((niche, index) => {
+      if (index < EAGER_ROWS) {
+        const live = liveBySlug.get(niche.slug);
+        if (live && live.videos.length > 0) {
+          return {
+            ...live,
+            videos: live.videos.slice(0, INDEX_EAGER_VIDEOS),
+          };
+        }
+        if (niche.videos.length > 0) {
+          return {
+            ...niche,
+            videos: niche.videos.slice(0, INDEX_EAGER_VIDEOS),
+            video_count: niche.videos.length,
+          };
+        }
       }
       return {
         ...nicheShell(niche),

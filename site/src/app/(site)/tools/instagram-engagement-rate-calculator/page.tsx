@@ -7,7 +7,7 @@ import { loadPlatformBenchmarks } from "@/lib/tools/benchmarks";
 
 const TITLE = "Free Instagram Engagement Rate & Reels Outlier Calculator";
 const DESCRIPTION =
-  "Calculate Instagram Reels engagement rate by views or followers, batch 3-10 post averages, saves and shares ratios, and outlier scores with Viral Now benchmarks.";
+  "Calculate Instagram Reels engagement rate by views or followers, 3-10 post batch averages, saves, shares, and outlier scores with Viral Now medians.";
 
 export const metadata = pageMetadata({
   title: TITLE,

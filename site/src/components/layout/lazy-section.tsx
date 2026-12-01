@@ -31,7 +31,7 @@
  * itself (globals.css matches `.rails > [data-island] > [data-section]`). Requires
  * <OffscreenSections /> on the page.
  */
-import { useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import { startTransition, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import { flushSync } from "react-dom";
 import { loadIslandCode, type IslandKey } from "./island-code";
 import { activateIsland, registerIsland, type IslandHandle } from "./offscreen-sections";
@@ -88,8 +88,12 @@ export function LazySection({ children, rootMargin = "75% 0px", code }: LazySect
       if (disposed) return;
       // Focus is read at swap time: it may have moved while the code was loading.
       const path = ref.current ? focusPath(ref.current) : null;
-      flushSync(() => setDeferred(false));
-      restoreFocus(ref.current, path);
+      if (path) {
+        flushSync(() => setDeferred(false));
+        restoreFocus(ref.current, path);
+      } else {
+        startTransition(() => setDeferred(false));
+      }
     };
     const island: IslandHandle = {
       wrapper: () => ref.current,

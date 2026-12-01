@@ -125,7 +125,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     category: "platform-mcp",
     seoTitle: "TikTok MCP Server for AI Agents | ContHunt",
     metaDescription:
-      "Connect ContHunt hosted TikTok MCP server (mcp.conthunt.app/mcp) to Claude, Cursor, Codex, and AI agents to search public TikTok videos, creators, hooks, and saved boards.",
+      "Connect ContHunt's hosted TikTok MCP server to Claude, Cursor, Codex, and AI agents to search public TikTok videos, creators, hooks, and boards.",
     h1: "Hosted TikTok MCP server for AI agents and content research.",
     eyebrow: "Platform MCP · TikTok",
     summary:
@@ -214,7 +214,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     category: "platform-mcp",
     seoTitle: "Instagram Reels MCP Server for AI Agents | ContHunt",
     metaDescription:
-      "Use ContHunt hosted Instagram Reels MCP server (mcp.conthunt.app/mcp) in Claude, Cursor, Codex, and AI workflows to search public Reels, audit creators, and dissect hooks.",
+      "Connect ContHunt's hosted Instagram Reels MCP server to Claude, Cursor, Codex, and AI workflows to search public Reels, creators, and hooks.",
     h1: "Hosted Instagram Reels MCP server for creator and brand research.",
     eyebrow: "Platform MCP · Instagram Reels",
     summary:
@@ -303,7 +303,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     category: "platform-mcp",
     seoTitle: "YouTube Shorts MCP Server for AI Agents | ContHunt",
     metaDescription:
-      "Connect ContHunt hosted YouTube Shorts MCP server (mcp.conthunt.app/mcp) to Claude, Cursor, Codex, and Gemini to find breakout Shorts, analyze hooks, and run Deep Search.",
+      "Connect ContHunt's hosted YouTube Shorts MCP server to Claude, Cursor, Codex, and Gemini to find breakout Shorts, analyze hooks, and Deep Search.",
     h1: "Hosted YouTube Shorts MCP server for outlier and format research.",
     eyebrow: "Platform MCP · YouTube Shorts",
     summary:
@@ -392,7 +392,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     category: "ai-assistant",
     seoTitle: "ContHunt + Claude MCP Integration: Video Research",
     metaDescription:
-      "Connect ContHunt hosted MCP connector (mcp.conthunt.app/mcp) to Claude.ai in two clicks. Research TikTok, Instagram Reels, and YouTube Shorts hooks directly in Claude.",
+      "Connect ContHunt's hosted MCP server to Claude.ai in two clicks to research TikTok, Instagram Reels, and YouTube Shorts hooks directly.",
     h1: "Connect ContHunt to Claude for live short-form video research.",
     eyebrow: "AI Assistant · Claude",
     summary:
@@ -481,7 +481,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     category: "coding-agent",
     seoTitle: "ContHunt + Claude Code MCP Setup: Video Research",
     metaDescription:
-      "Add ContHunt hosted MCP server to Claude Code with one command. Research TikTok, Instagram Reels, and YouTube Shorts outliers and generate briefs from your terminal.",
+      "Add ContHunt's hosted MCP server to Claude Code in one command to research TikTok, Reels, and Shorts outliers and draft briefs from terminal.",
     h1: "Add ContHunt MCP to Claude Code in one terminal command.",
     eyebrow: "Coding Agent · Claude Code",
     summary:
@@ -571,7 +571,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     category: "coding-agent",
     seoTitle: "ContHunt + Cursor MCP Integration: Video Research",
     metaDescription:
-      "Install ContHunt hosted MCP server in Cursor via one-click deeplink or ~/.cursor/mcp.json. Search TikTok, Instagram Reels, and YouTube Shorts without leaving your IDE.",
+      "Install ContHunt's hosted MCP server in Cursor via deeplink or mcp.json to search TikTok, Reels, and Shorts without leaving your IDE.",
     h1: "Use ContHunt MCP inside Cursor for data-backed growth engineering.",
     eyebrow: "Coding Agent · Cursor",
     summary:
@@ -929,7 +929,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     category: "automation",
     seoTitle: "ContHunt + n8n MCP Integration: Video Workflows",
     metaDescription:
-      "Connect ContHunt hosted MCP server (mcp.conthunt.app/mcp) to n8n AI Agent workflows using n8n MCP Client Tool node to automate TikTok, Reels, and Shorts intelligence.",
+      "Connect ContHunt's hosted MCP server to n8n AI Agent workflows via the MCP Client Tool node to automate TikTok, Reels, and Shorts research.",
     h1: "Automate TikTok, Reels, and Shorts research in n8n via MCP.",
     eyebrow: "Automation · n8n",
     summary:
@@ -1018,7 +1018,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     category: "automation",
     seoTitle: "ContHunt + Zapier MCP: Short-Form Video Workflows",
     metaDescription:
-      "Connect ContHunt hosted MCP server (mcp.conthunt.app/mcp) with Zapier Agents and MCP workflows to route TikTok, Reels, and Shorts research into Slack, Notion, and CRMs.",
+      "Connect ContHunt's hosted MCP server with Zapier Agents to route TikTok, Reels, and Shorts research directly into Slack, Notion, and CRMs.",
     h1: "Connect ContHunt to Zapier Agents and MCP workflows.",
     eyebrow: "Automation · Zapier",
     summary:

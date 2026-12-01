@@ -1,7 +1,8 @@
 ---
 title: "TikTok Shop Analytics Tools (2026): Sales Estimates vs. Creative Research"
 slug: tiktok-shop-analytics-tools
-seoTitle: "TikTok Shop Analytics Tools (2026): Kalodata, FastMoss & Creative Tools"
+seoTitle: "TikTok Shop Analytics Tools (2026): Kalodata vs Creative"
+seoDescription: "Compare TikTok Shop analytics tools by data source: modeled GMV and shop databases (Kalodata, FastMoss) vs. cross-platform hook research."
 excerpt: "Compare TikTok Shop analytics tools by what they actually measure: modeled GMV and shop databases (Kalodata, FastMoss) vs. cross-platform hook research (ContHunt)."
 date: 2026-11-23
 updated: 2026-11-23

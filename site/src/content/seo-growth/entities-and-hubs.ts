@@ -122,7 +122,7 @@ export const USE_CASE_PAGES: readonly UseCasePageSpec[] = [
     name: "UGC Agencies",
     seoTitle: "Short-Form Video Research for UGC Agencies | ContHunt",
     metaDescription:
-      "Build evidence-backed UGC creative briefs faster. Discover outlier hooks across TikTok, Instagram Reels, and YouTube Shorts, save client boards, and connect via MCP.",
+      "Build evidence-backed UGC creative briefs faster. Discover outlier hooks across TikTok, Reels, and Shorts, save client boards, and use MCP.",
     h1: "Turn cross-platform outlier research into client-ready UGC briefs.",
     subtitle:
       "Stop pasting scattered TikTok links into spreadsheets before every sprint. Research winning hooks, creator angles, and repeatable ad structures across TikTok, Instagram Reels, and YouTube Shorts in one workspace.",
@@ -378,7 +378,7 @@ export const USE_CASE_PAGES: readonly UseCasePageSpec[] = [
     name: "Short-Form Creators",
     seoTitle: "Viral Hook Research for Short-Form Creators | ContHunt",
     metaDescription:
-      "Beat blank-page syndrome with real outlier research. Find winning hooks, analyze peers, and save swipe boards across TikTok, Instagram Reels, and YouTube Shorts.",
+      "Beat blank-page syndrome with real outlier research. Find winning hooks, audit peers, and save swipe boards across TikTok, Reels, and Shorts.",
     h1: "Know what hooks your audience before you hit record.",
     subtitle:
       "Replace endless doom-scrolling with focused research across TikTok, Instagram Reels, and YouTube Shorts—spot outlier videos in your niche, save inspiration to boards, and sharpen your opening three seconds.",
@@ -509,7 +509,7 @@ export const GLOSSARY_TERMS: readonly GlossaryTermSpec[] = [
     term: "Outlier Video",
     seoTitle: "What Is an Outlier Video? Formula & Examples | ContHunt",
     metaDescription:
-      "Learn what an outlier video is on TikTok, Instagram Reels, and YouTube Shorts, how to calculate the outlier multiplier against median views, and why strategists track it.",
+      "Learn what an outlier video is on TikTok, Reels, and Shorts, how to calculate the outlier multiplier against median views, and why teams track it.",
     shortDefinition:
       "An outlier video is a post whose views significantly exceed the posting account's typical baseline—most reliably measured as a multiple of that account's recent median views rather than its follower count.",
     deepDive:
@@ -645,7 +645,7 @@ export const GLOSSARY_TERMS: readonly GlossaryTermSpec[] = [
     term: "Virality Score",
     seoTitle: "What Is a Virality Score? Formula & Guide | ContHunt",
     metaDescription:
-      "Learn how virality scores combine outlier view multiples, engagement ratios, and view velocity to rank breakout short-form videos—and what to check behind the score.",
+      "Learn how virality scores combine outlier multiples, engagement ratios, and velocity to rank breakout short-form videos—and what to verify.",
     shortDefinition:
       "A virality score is a composite ranking metric that summarizes how unusually well a video is performing by combining relative view lift (outlier multiple), interaction ratios, and—when time-series data exists—view velocity.",
     deepDive:
@@ -679,7 +679,7 @@ export const GLOSSARY_TERMS: readonly GlossaryTermSpec[] = [
     term: "MCP Content Research",
     seoTitle: "What Is MCP Content Research? | ContHunt Glossary",
     metaDescription:
-      "Learn how Model Context Protocol (MCP) content research lets AI assistants like Claude, ChatGPT, and Cursor query real short-form video data, boards, and transcripts directly.",
+      "Learn how MCP content research lets Claude, ChatGPT, and Cursor query real TikTok, Reels, and Shorts video data, boards, and transcripts directly.",
     shortDefinition:
       "MCP content research is the workflow of connecting an AI assistant or autonomous agent to a live content-intelligence tool via the Model Context Protocol (MCP) so the model researches real video metrics, boards, and transcripts directly instead of relying on stale training data or manual CSV uploads.",
     deepDive:
@@ -712,7 +712,7 @@ export const GLOSSARY_TERMS: readonly GlossaryTermSpec[] = [
     term: "UGC Whitelisting",
     seoTitle: "What Is UGC Whitelisting (Spark Ads)? | ContHunt",
     metaDescription:
-      "Understand UGC whitelisting—running paid social ads through a creator's handle via Meta Partnership Ads or TikTok Spark Ads—plus licensing and creative research best practices.",
+      "Understand UGC whitelisting via Meta Partnership Ads and TikTok Spark Ads—plus creator licensing, usage rights, and creative research tips.",
     shortDefinition:
       "UGC whitelisting (also known as creator licensing, Meta Partnership Ads, or TikTok Spark Ads) is the paid-social practice where a brand runs ads through a creator's own social handle rather than solely from the brand's official account.",
     deepDive:
@@ -745,7 +745,7 @@ export const GLOSSARY_TERMS: readonly GlossaryTermSpec[] = [
     term: "Watch Time Ratio",
     seoTitle: "What Is Watch Time Ratio (APV)? | ContHunt Glossary",
     metaDescription:
-      "Learn how watch time ratio (average percentage viewed) drives TikTok, Instagram Reels, and YouTube Shorts distribution, including how loops push ratios above 100%.",
+      "Learn how watch time ratio (average percentage viewed) drives TikTok, Reels, and Shorts reach, and how loops push ratios above 100%.",
     shortDefinition:
       "Watch time ratio (also called average percentage viewed) is the average watch duration of a video divided by its total length, showing how much of the clip viewers consume—including replays above 100%.",
     deepDive:
@@ -847,7 +847,7 @@ export const GLOSSARY_TERMS: readonly GlossaryTermSpec[] = [
     term: "Share Rate",
     seoTitle: "What Is Share Rate in Short-Form Video? | ContHunt Glossary",
     metaDescription:
-      "Learn how share rate (sends per view) drives organic distribution on Instagram Reels, TikTok, and YouTube Shorts, and what triggers viewers to send clips to friends.",
+      "Learn how share rate (sends per view) drives organic reach on Instagram Reels, TikTok, and YouTube Shorts, and what triggers viewer shares.",
     shortDefinition:
       "Share rate is the percentage of viewers who send a short-form video to someone else via DMs, messaging apps, reposts, or copied links—one of the strongest signals of social resonance.",
     deepDive:
@@ -881,7 +881,7 @@ export const GLOSSARY_TERMS: readonly GlossaryTermSpec[] = [
     term: "FYP Algorithm",
     seoTitle: "How the FYP Algorithm Works | ContHunt Glossary",
     metaDescription:
-      "Understand how interest-graph For You Page (FYP) recommendation systems test, score, and expand short-form videos across TikTok, Instagram Reels, and YouTube Shorts.",
+      "Understand how interest-graph For You Page (FYP) algorithms test, score, and expand short-form videos across TikTok, Reels, and YouTube Shorts.",
     shortDefinition:
       "The FYP (For You Page) algorithm is an interest-graph recommendation system—pioneered at scale by TikTok and echoed by Instagram Reels and YouTube Shorts—that distributes videos to non-followers based on viewer behavior signals rather than follower count alone.",
     deepDive:
@@ -947,7 +947,7 @@ export const GLOSSARY_TERMS: readonly GlossaryTermSpec[] = [
     term: "Faceless Shorts",
     seoTitle: "What Are Faceless Shorts? Formats & Guide | ContHunt",
     metaDescription:
-      "Understand faceless short-form video channels across YouTube Shorts, TikTok, and Instagram Reels—common formats, retention mechanics, and how operators research topics.",
+      "Understand faceless short-form video channels across Shorts, TikTok, and Reels—common formats, retention mechanics, and topic research.",
     shortDefinition:
       "Faceless shorts are vertical videos published on YouTube Shorts, TikTok, or Instagram Reels that tell stories, explain concepts, or demonstrate products without an on-camera presenter's face.",
     deepDive:
@@ -980,7 +980,7 @@ export const GLOSSARY_TERMS: readonly GlossaryTermSpec[] = [
     term: "Content Intelligence",
     seoTitle: "What Is Content Intelligence? | ContHunt Glossary",
     metaDescription:
-      "Learn what content intelligence means for TikTok, Instagram Reels, and YouTube Shorts teams—combining cross-platform discovery, outlier analytics, hook analysis, and MCP workflows.",
+      "Learn what content intelligence means for TikTok, Reels, and Shorts teams—combining cross-platform discovery, outlier analytics, and MCP workflows.",
     shortDefinition:
       "Content intelligence is the systematic practice of collecting, benchmarking, and analyzing real short-form video performance—outlier reach, hook structures, transcripts, and engagement patterns—to guide what a team scripts and films next.",
     deepDive:
@@ -1014,7 +1014,7 @@ export const USE_CASES_HUB: HubPageCopy = {
   path: "/use-cases",
   seoTitle: "Short-Form Video Intelligence Use Cases | ContHunt",
   metaDescription:
-    "See how UGC agencies, ecommerce brands, SaaS growth teams, faceless channels, short-form creators, and AI agent builders use ContHunt across TikTok, Reels, and Shorts.",
+    "See how UGC agencies, ecommerce brands, SaaS teams, creators, and AI agent builders use ContHunt across TikTok, Reels, and YouTube Shorts.",
   eyebrow: "Use Cases",
   h1: "Built for teams that turn short-form video research into output.",
   subtitle:
@@ -1046,7 +1046,7 @@ export const GLOSSARY_HUB: HubPageCopy = {
   path: "/glossary",
   seoTitle: "Short-Form Video & Social Analytics Glossary | ContHunt",
   metaDescription:
-    "Clear definitions, formulas, and practical context for 15 core short-form video terms—outlier video, hook rate, 3-second retention, watch time ratio, MCP content research, and more.",
+    "Clear definitions and formulas for 15 core short-form video terms—outlier video, hook rate, 3-second retention, watch time ratio, and MCP.",
   eyebrow: "Glossary",
   h1: "Short-form video & content intelligence glossary.",
   subtitle:
@@ -1079,7 +1079,7 @@ export const HUB_COPY: GrowthHubCopyMap = {
     path: "/data",
     seoTitle: "Short-Form Video Data Hub: Hooks & Hashtags | ContHunt",
     metaDescription:
-      "Explore ContHunt's public short-form video data hub: sampled viral hooks, recurring hashtags, curated boards, featured creators, and the 2026 Virality Index across TikTok, Reels, and Shorts.",
+      "Explore ContHunt's public short-form video data hub: viral hooks, recurring hashtags, curated boards, featured creators, and the Virality Index.",
     eyebrow: "Public Data Hub",
     h1: "Public short-form video data across TikTok, Reels, and YouTube Shorts.",
     subtitle:
@@ -1156,7 +1156,7 @@ export const HUB_COPY: GrowthHubCopyMap = {
     path: "/data/trending-hashtags",
     seoTitle: "Trending Short-Form Hashtags Directory | ContHunt",
     metaDescription:
-      "Inspect recurring hashtags extracted from ContHunt's public breakout video snapshot—frequency, median views, top platform, and niche overlap across TikTok, Reels, and Shorts.",
+      "Inspect recurring hashtags from ContHunt's public breakout snapshot—frequency, median views, top platform, and niche overlap across platforms.",
     eyebrow: "Data Hub · Hashtags",
     h1: "Hashtags showing up across breakout short-form clips.",
     subtitle:
@@ -1270,7 +1270,7 @@ export const HUB_COPY: GrowthHubCopyMap = {
     path: "/newsletter",
     seoTitle: "ContHunt Short-Form Video Intelligence Dispatch | Newsletter",
     metaDescription:
-      "Get concise breakdowns of breakout short-form hooks, cross-platform formats, and AI-assisted research workflows across TikTok, Instagram Reels, and YouTube Shorts.",
+      "Get concise breakdowns of breakout short-form hooks, cross-platform formats, and AI-assisted research across TikTok, Reels, and YouTube Shorts.",
     eyebrow: "Newsletter",
     h1: "Practical short-form video intelligence—zero fluff.",
     subtitle:
@@ -1307,7 +1307,7 @@ export const HUB_COPY: GrowthHubCopyMap = {
     path: "/partners",
     seoTitle: "Ecosystem & Integration Partner Program | ContHunt",
     metaDescription:
-      "Explore open partner categories for ContHunt across scheduling, video editing, UGC marketplaces, AI agent frameworks, analytics, and creator CRMs—built around our hosted MCP.",
+      "Explore ContHunt partner categories across scheduling, editing, UGC marketplaces, AI agent frameworks, analytics, and CRMs built on hosted MCP.",
     eyebrow: "Ecosystem & Partners",
     h1: "Partner with ContHunt across the short-form creative stack.",
     subtitle:

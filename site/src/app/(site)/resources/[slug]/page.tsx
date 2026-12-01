@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post || post.section !== "resources") notFound();
   const url = post.href;
   const title = postSeoTitle(post);
-  const description = clamp(post.excerpt, DESCRIPTION_MAX);
+  const description = clamp(post.seoDescription ?? post.excerpt, DESCRIPTION_MAX);
   return {
     title: { absolute: title },
     description,

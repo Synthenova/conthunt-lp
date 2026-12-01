@@ -17,7 +17,6 @@
  */
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent } from "react";
 import { cn } from "@/lib/cn";
-import { useInView } from "@/lib/media";
 import { cardFile, isPlayable } from "@/lib/viral-now/api";
 import { creatorLabel, formatCount } from "@/lib/viral-now/format";
 import { freshVideoUrl, refreshVideoUrl } from "@/lib/viral-now/media-store";
@@ -47,22 +46,31 @@ export interface VideoCardProps {
 export function VideoCard({ video, variant, eager = false, early = false, tabStop = false, entrance, onOpen }: VideoCardProps) {
   const { reducedMotion: reduced } = useViralNow();
   const [active, setActive] = useState(false);
+  const [canHover, setCanHover] = useState(false);
   const [src, setSrc] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
   const [failed, setFailed] = useState(false);
   const timer = useRef<number | undefined>(undefined);
   const videoRef = useRef<HTMLVideoElement>(null);
   const cardRef = useRef<HTMLButtonElement>(null);
-  const onScreen = useInView(cardRef, { rootMargin: "200px" });
   const youtubeId = video.platform === "youtube" ? youtubeVideoId(video.url) : null;
-  const shouldClear = !!youtubeId || reduced || (!onScreen && !active);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(hover: hover) and (pointer: fine)");
+    const update = () => setCanHover(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
+
+  const shouldClear = !!youtubeId || reduced || !canHover || !active;
   if (shouldClear && src !== null) setSrc(null);
   const file = useMemo(() => (youtubeId ? video : cardFile(video)), [video, youtubeId]);
   const canPlay = isPlayable(file.video);
 
   useEffect(() => () => window.clearTimeout(timer.current), []);
 
-  // Buffer the stored file while the card is on screen. Hover only starts playback.
+  // Load hover preview only on desktop fine-pointer hover/focus so mobile and idle rows never fetch MP4s.
   useEffect(() => {
     if (shouldClear) return;
     if (!canPlay || failed || src) return;
@@ -168,7 +176,7 @@ export function VideoCard({ video, variant, eager = false, early = false, tabSto
           muted
           loop
           playsInline
-          preload="auto"
+          preload="metadata"
           disablePictureInPicture
           disableRemotePlayback
           aria-hidden="true"

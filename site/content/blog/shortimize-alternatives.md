@@ -1,6 +1,7 @@
 ---
 title: "Shortimize alternatives for short-form video research and tracking"
 slug: shortimize-alternatives
+seoTitle: "Shortimize Alternatives (2026)"
 excerpt: "Compare Shortimize with native analytics and ContHunt by tracking, public creative research, pricing and AI-agent access."
 date: 2026-11-22
 updated: 2026-11-23

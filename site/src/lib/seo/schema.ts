@@ -14,6 +14,7 @@ import { PLANS, TRIAL_DAYS } from "@/components/sections/pricing/plans";
 import type { PostSummary } from "@/lib/blog/types";
 import { DOCS_URL, MCP_SERVER_URL, ROUTES } from "@/lib/links";
 import { DEFAULT_OG_IMAGE, PRODUCT_SUMMARY, SITE_NAME, SITE_URL, absoluteUrl } from "./site";
+import { HOME_DEEPDIVE_VIDEO, getVideoForPath, type SiteVideoAsset } from "./videos";
 
 export type JsonLdNode = Record<string, unknown>;
 
@@ -136,8 +137,41 @@ export function softwareApplicationNode(): JsonLdNode {
   };
 }
 
-/** Home page graph: Organization + WebSite + SoftwareApplication. */
-export const homeGraph = (): JsonLdNode => graph(organizationNode(), websiteNode(), softwareApplicationNode());
+export function videoObjectNode(video: SiteVideoAsset): JsonLdNode {
+  const pageUrl = absoluteUrl(video.pagePath);
+  return {
+    "@type": "VideoObject",
+    "@id": `${pageUrl}#video-${video.id}`,
+    name: video.name,
+    description: video.description,
+    thumbnailUrl: [absoluteUrl(video.thumbnailPath)],
+    uploadDate: video.uploadDate,
+    duration: video.duration,
+    contentUrl: absoluteUrl(video.contentPath),
+    embedUrl: `${pageUrl}#video-${video.id}`,
+    width: video.width,
+    height: video.height,
+    inLanguage: "en",
+    isFamilyFriendly: true,
+    publisher: { "@id": IDS.organization },
+    transcript: video.transcript,
+    ...(video.clips?.length
+      ? {
+          hasPart: video.clips.map((clip) => ({
+            "@type": "Clip",
+            name: clip.name,
+            startOffset: clip.startOffset,
+            endOffset: clip.endOffset,
+            url: `${pageUrl}#video-${video.id}&t=${clip.startOffset}`,
+          })),
+        }
+      : {}),
+  };
+}
+
+/** Home page graph: Organization + WebSite + SoftwareApplication + Deep Dive VideoObject. */
+export const homeGraph = (): JsonLdNode =>
+  graph(organizationNode(), websiteNode(), softwareApplicationNode(), videoObjectNode(HOME_DEEPDIVE_VIDEO));
 
 /* --------------------------------------------------------------- breadcrumbs */
 
@@ -207,7 +241,8 @@ export function blogPostingNode(post: PostForSchema): JsonLdNode {
 /** BlogPosting + BreadcrumbList (Home > Resources > article). */
 export function articleGraph(post: PostForSchema): JsonLdNode {
   const url = absoluteUrl(post.href);
-  return graph(
+  const video = getVideoForPath(post.href);
+  const nodes: JsonLdNode[] = [
     blogPostingNode(post),
     breadcrumbNode(
       [
@@ -217,7 +252,9 @@ export function articleGraph(post: PostForSchema): JsonLdNode {
       ],
       `${url}#breadcrumb`,
     ),
-  );
+  ];
+  if (video) nodes.push(videoObjectNode(video));
+  return graph(...nodes);
 }
 
 /** /resources: CollectionPage with an ItemList of articles, the Blog, the publisher and a breadcrumb. */

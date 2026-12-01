@@ -106,6 +106,8 @@ export interface PostSummary {
   title: string;
   /** Short search title without the brand suffix, when the full title would not fit. */
   seoTitle: string | null;
+  /** Short search description (<=160 chars) when excerpt would clamp. */
+  seoDescription?: string | null;
   excerpt: string;
   /** ISO date, YYYY-MM-DD. Published date. */
   date: string;

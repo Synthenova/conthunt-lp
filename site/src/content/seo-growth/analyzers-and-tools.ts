@@ -202,7 +202,7 @@ export const ANALYZER_PAGES: readonly AnalyzerPageSpec[] = [
     platform: "instagram",
     seoTitle: "Free Instagram Reels Account Analyzer | ContHunt",
     metaDescription:
-      "Audit any public Instagram Reels account: benchmark median Reel views, identify 3x+ breakout Reels, compare comment/share triggers, and diagnose format performance.",
+      "Audit any public Instagram Reels account: benchmark median Reel views, spot 3x+ breakout Reels, and diagnose format performance.",
     h1: "Analyze any public Instagram Reels account without guessing.",
     subtitle:
       "Separate Reels that actually broke into Explore and Reels feeds from posts propped up by existing followers — using median view baselines, outlier multipliers, and comment-to-view signals.",
@@ -661,7 +661,7 @@ export const FREE_UTILITY_PAGES: readonly FreeUtilityPageSpec[] = [
     slug: "viral-outlier-score-calculator",
     seoTitle: "Viral Outlier Score Calculator (Free) | ContHunt",
     metaDescription:
-      "Compute any video true viral outlier multiplier using account median views (not distorted averages) across TikTok, Instagram Reels, and YouTube Shorts — free, no signup.",
+      "Compute any video's true viral outlier multiplier using account median views across TikTok, Instagram Reels, and YouTube Shorts — free, no signup.",
     h1: "Viral outlier score calculator for TikTok, Reels, and Shorts.",
     subtitle:
       "Paste one video view count plus 5–10 recent posts from the same creator to calculate the true median baseline, outlier multiplier (1x–10x+), and whether a clip is worth replicating.",
@@ -720,7 +720,7 @@ export const FREE_UTILITY_PAGES: readonly FreeUtilityPageSpec[] = [
     slug: "short-form-cpm-rpm-calculator",
     seoTitle: "Short-Form CPM, RPM & Payout Calculator | ContHunt",
     metaDescription:
-      "Estimate YouTube Shorts RPM, TikTok Creator Rewards earnings, UGC brand deal CPMs, and required views to hit revenue targets — transparent, editable assumptions, no login.",
+      "Estimate YouTube Shorts RPM, TikTok Creator Rewards, UGC brand deal CPMs, and required views to hit revenue targets — free, no login.",
     h1: "Short-form CPM, RPM & creator revenue calculator.",
     subtitle:
       "Model ad-share RPM, UGC retainer CPMs, and sponsor deal pricing across TikTok, Instagram Reels, and YouTube Shorts — with fully editable assumptions instead of made-up promises.",
@@ -779,7 +779,7 @@ export const FREE_UTILITY_PAGES: readonly FreeUtilityPageSpec[] = [
     slug: "viral-hook-generator",
     seoTitle: "Free Viral Hook Generator (24 Templates) | ContHunt",
     metaDescription:
-      "Generate scroll-stopping opening hooks for TikTok, Instagram Reels, and YouTube Shorts from 24 structured templates across 7 niches and 6 hook styles — free, no signup.",
+      "Generate opening hooks for TikTok, Instagram Reels, and YouTube Shorts from 24 templates across 7 niches and 6 hook styles — free, no signup.",
     h1: "Viral short-form hook generator & template library.",
     subtitle:
       "Pick your niche, hook style, topic, and target audience to generate crisp first-3-second openings paired with matching visual cues — built from repeatable short-form structures.",

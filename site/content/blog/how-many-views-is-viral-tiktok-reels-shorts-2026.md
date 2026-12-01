@@ -1,7 +1,7 @@
 ---
 title: "How Many Views Is Viral on TikTok, Reels & YouTube Shorts in 2026? (1,500-Video Data Study)"
 slug: how-many-views-is-viral-tiktok-reels-shorts-2026
-seoTitle: "How Many Views Is Viral on TikTok, Reels & Shorts (2026 Data)"
+seoTitle: "How Many Views Is Viral in 2026? (1,500-Video Study)"
 excerpt: "Data-backed 2026 viral view thresholds across 1,500 public TikToks, Instagram Reels, and YouTube Shorts: exact p50, p75, p90, and p95 cutoffs across 5 niches."
 date: "2026-11-24"
 updated: "2026-11-24"

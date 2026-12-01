@@ -142,7 +142,7 @@ Other people's Reels are a pattern library, not a script library. Search one top
 
 ContHunt is built for that pass. It searches TikTok, Instagram Reels, and YouTube Shorts. [How Deep Search works](/resources/how-deep-search-works). It watches 500 to 1,000 videos in under five minutes and returns a ranked answer with the videos as evidence. A useful prompt names the format and the topic, such as form corrections for a squat, and asks what the opening shows. The answer is evidence you can open. It is not a guarantee that the same opening will be distributed on your account. Do not copy footage, wording, or a watermarked edit. Tracking in ContHunt is experimental and remains public data.
 
-After you post, the judgment moves to your insights. [Instagram Reels analytics](/blog/instagram-reels-analytics) is the sheet: similar length, same age, watch time next to saves and shares. A format that people finish and save is a format to repeat with a new example. A format that people skip is retired or reopened. Do not post it again only because the list called it an idea.
+After you post, the judgment moves to your insights. [Instagram Reels analytics](/blog/instagram-reels-analytics) is the sheet: similar length, same age, watch time next to saves and shares. A format that people finish and save is a format to repeat with a new example. A format that people skip is retired or reopened. Do not post it again only because the list called it an idea. You can score a single Reel or a 3-to-10-post batch against public niche medians with our [free Instagram engagement rate calculator](/tools/instagram-engagement-rate-calculator) and [creator tools hub](/tools).
 
 If you also post the same clip as a YouTube Short, do not treat Instagram insights as YouTube proof. The counts are not the same system. Compare each app on its own screen.
 
@@ -157,7 +157,7 @@ Repeat a format only when you can point at your own Reel and answer yes.
 - Was the file vertical, audible, and free of another app's watermark?
 - Did you look at watch time, saves, and shares before you scheduled five more?
 
-A Reel that gets watched is easy to understand immediately and specific enough that someone keeps it or sends it. Pick one of the 15, keep the labels aligned, and let your own sheet decide the repeat. The list does not.
+A Reel that gets watched is easy to understand immediately and specific enough that someone keeps it or sends it. Pick one of the 15, keep the labels aligned, and let your own sheet decide the repeat. The list does not. If your team also tracks competitor Reels and brand mentions across channels, compare options in our [best social media monitoring tools guide](/blog/best-social-media-monitoring-tools).
 
 [Get started]({{GET_STARTED_URL}}) with a search on the single format you will film this week. Save the public openings that state the topic immediately, and write your version before you scroll any further.
 

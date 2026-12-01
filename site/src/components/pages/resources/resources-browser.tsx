@@ -16,7 +16,7 @@
  * `ResourcesBrowser` reads the URL (needs a Suspense boundary); `ResourcesBrowserView`
  * is the same UI with controlled props, used as the static fallback.
  */
-import { useCallback, useEffect, useRef, useState } from "react";
+import { startTransition, useCallback, useDeferredValue, useEffect, useRef, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { AnimatePresence, LayoutGroup, m } from "motion/react";
 import { LazyMotionConfig } from "@/components/ui/lazy-motion";
@@ -183,11 +183,12 @@ export function ResourcesBrowserView({
   const root = useRef<HTMLDivElement>(null);
   const searchRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState("");
+  const deferredQuery = useDeferredValue(query);
 
   const counts: Record<string, number> = {};
   for (const p of posts) counts[p.category] = (counts[p.category] ?? 0) + 1;
 
-  const q = norm(query.trim());
+  const q = norm(deferredQuery.trim());
   const filtered = posts.filter(
     (p) =>
       (category === "All" || p.category === category) &&
@@ -339,21 +340,52 @@ export function ResourcesBrowserView({
             )}
           </AnimatePresence>
 
-          <m.div
-            layout
-            transition={{ type: "spring", duration: 0.5, bounce: 0 }}
-            className="mt-[clamp(2.5rem,5vw,4.5rem)] grid gap-x-6 gap-y-14 md:grid-cols-2 lg:grid-cols-3 xl:gap-x-6"
-          >
-            <AnimatePresence initial={false} mode="popLayout">
+          {grid.length <= 18 ? (
+            <m.div
+              layout
+              transition={{ type: "spring", duration: 0.5, bounce: 0 }}
+              className="mt-[clamp(2.5rem,5vw,4.5rem)] grid gap-x-6 gap-y-14 md:grid-cols-2 lg:grid-cols-3 xl:gap-x-6"
+            >
+              <AnimatePresence initial={false} mode="popLayout">
+                {grid.map((p) => (
+                  <m.div
+                    key={p.slug}
+                    layout="position"
+                    initial={{ opacity: 0, scale: 0.97 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.97 }}
+                    transition={{ type: "spring", duration: 0.5, bounce: 0 }}
+                    className="h-full"
+                  >
+                    <div data-grid-card className="h-full">
+                      <BlogCard
+                        post={p}
+                        variant="grid"
+                        showDate
+                        className="h-full"
+                        sizes="(min-width: 1280px) 20vw, (min-width: 1024px) 26vw, (min-width: 768px) 40vw, 90vw"
+                      />
+                    </div>
+                  </m.div>
+                ))}
+              </AnimatePresence>
+              {showTile && (
+                <GridTopicTile
+                  key="topic-tile"
+                  options={topics}
+                  value={category}
+                  onPick={pickTopic}
+                  className={cn(TILE_MD[grid.length % 2 === 0 ? "wide" : "narrow"], TILE_LG[tileLg])}
+                />
+              )}
+            </m.div>
+          ) : (
+            <div className="mt-[clamp(2.5rem,5vw,4.5rem)] grid gap-x-6 gap-y-14 md:grid-cols-2 lg:grid-cols-3 xl:gap-x-6">
               {grid.map((p) => (
-                <m.div
+                <div
                   key={p.slug}
-                  layout="position"
-                  initial={{ opacity: 0, scale: 0.97 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.97 }}
-                  transition={{ type: "spring", duration: 0.5, bounce: 0 }}
                   className="h-full"
+                  style={{ contentVisibility: "auto", containIntrinsicSize: "auto 380px" }}
                 >
                   <div data-grid-card className="h-full">
                     <BlogCard
@@ -364,19 +396,19 @@ export function ResourcesBrowserView({
                       sizes="(min-width: 1280px) 20vw, (min-width: 1024px) 26vw, (min-width: 768px) 40vw, 90vw"
                     />
                   </div>
-                </m.div>
+                </div>
               ))}
-            </AnimatePresence>
-            {showTile && (
-              <GridTopicTile
-                key="topic-tile"
-                options={topics}
-                value={category}
-                onPick={pickTopic}
-                className={cn(TILE_MD[grid.length % 2 === 0 ? "wide" : "narrow"], TILE_LG[tileLg])}
-              />
-            )}
-          </m.div>
+              {showTile && (
+                <GridTopicTile
+                  key="topic-tile"
+                  options={topics}
+                  value={category}
+                  onPick={pickTopic}
+                  className={cn(TILE_MD[grid.length % 2 === 0 ? "wide" : "narrow"], TILE_LG[tileLg])}
+                />
+              )}
+            </div>
+          )}
 
           {grid.length === 0 && !featured && (
             <div className="mt-10 flex flex-col items-start gap-4 rounded-card bg-surface p-8" role="status">
@@ -429,7 +461,7 @@ export function ResourcesBrowser(props: ResourcesBrowserProps) {
   const choose = useCallback(
     (next: CategoryFilter) => {
       pending.current = next;
-      setCategory(next);
+      startTransition(() => setCategory(next));
       window.clearTimeout(clear.current);
       clear.current = window.setTimeout(() => {
         pending.current = null;

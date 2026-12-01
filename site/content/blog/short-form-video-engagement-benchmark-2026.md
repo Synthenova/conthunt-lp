@@ -1,6 +1,8 @@
 ---
 title: "Short-Form Video Engagement Benchmark 2026: 1,500 Public TikToks, Reels & Shorts"
 slug: short-form-video-engagement-benchmark-2026
+seoTitle: "2026 Short-Form Video Engagement Benchmark (1,500 Clips)"
+seoDescription: "First-party 2026 benchmark of 1,500 public TikToks, Reels, and Shorts across 5 commercial niches, with downloadable CSV and JSON data."
 excerpt: "First-party public benchmark of 1,500 English, non-ad TikTok, Instagram Reels, and YouTube Shorts posts across five commercial niches, with downloadable CSV and JSON appendices."
 date: "2026-11-23"
 updated: "2026-11-23"

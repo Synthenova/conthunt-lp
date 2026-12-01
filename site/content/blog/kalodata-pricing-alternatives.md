@@ -1,6 +1,7 @@
 ---
 title: "Kalodata pricing and alternatives: choosing TikTok Shop research tools"
 slug: kalodata-pricing-alternatives
+seoTitle: "Kalodata Pricing & Alternatives (2026)"
 excerpt: "Compare Kalodata with TikTok Shop analytics and cross-platform creative research tools, and check which cost and data limits matter."
 date: 2026-11-22
 updated: 2026-11-23

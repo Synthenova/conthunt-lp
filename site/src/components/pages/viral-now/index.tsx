@@ -18,7 +18,7 @@
  */
 import { Emphasis } from "@/components/ui/emphasis";
 import { SectionHeader } from "@/components/ui/section-header";
-import { loadNicheBoard, loadViralNowData, loadViralNowInitial } from "@/lib/viral-now/load";
+import { loadNicheBoard, loadViralNowData, loadViralNowIndexInitial, loadViralNowInitial } from "@/lib/viral-now/load";
 import { CtaBand } from "./cta-band";
 import { Explorer } from "./explorer";
 import { Facts, StatusLine, Subline } from "./header-parts";
@@ -35,8 +35,8 @@ export default async function ViralNowPage({ niche = null }: ViralNowPageProps) 
   const known = niche && loadViralNowData().niches.some((n) => n.slug === niche) ? niche : null;
   const board = known ? await loadNicheBoard(known) : null;
   const initialActive = board ? known : null;
-  // The index paints shells. A slug page paints that niche's videos so a crawler sees them.
-  const initial = loadViralNowInitial(initialActive, board);
+  // The index SSRs the first rows so row 0 posters paint immediately; a slug page paints that niche's full board.
+  const initial = initialActive ? loadViralNowInitial(initialActive, board) : await loadViralNowIndexInitial();
 
   return (
     <ViralNowProvider initial={initial}>

@@ -45,6 +45,7 @@ export function robotsTxt(siteUrl: string = SITE_URL): string {
     "Disallow: /llm-md",
     "",
     `Sitemap: ${origin}/sitemap.xml`,
+    `Sitemap: ${origin}/video-sitemap.xml`,
     "",
   ].join("\n");
 }

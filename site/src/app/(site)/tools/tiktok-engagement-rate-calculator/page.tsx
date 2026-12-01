@@ -7,7 +7,7 @@ import { loadPlatformBenchmarks } from "@/lib/tools/benchmarks";
 
 const TITLE = "Free TikTok Engagement Rate & Outlier Calculator";
 const DESCRIPTION =
-  "Calculate TikTok engagement rate by views or followers, like-to-view, save-to-view, share-to-view, and breakout outlier scores against real Viral Now niche medians.";
+  "Calculate TikTok engagement rate by views or followers, like, save, and share ratios, and outlier scores against real Viral Now niche medians.";
 
 export const metadata = pageMetadata({
   title: TITLE,

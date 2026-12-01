@@ -31,6 +31,10 @@ import { loadPlatformBenchmarks } from "@/lib/tools/benchmarks";
 import { BOARD_SIZE } from "@/lib/viral-now/ranking";
 import { snapshotDescription } from "@/lib/viral-now/copy";
 import { loadViralNowData } from "@/lib/viral-now/load";
+import { INTEGRATION_PAGES } from "@/content/seo-growth/integrations";
+import { COMPARISON_PAGES } from "@/content/seo-growth/comparisons";
+import { USE_CASE_PAGES, GLOSSARY_TERMS } from "@/content/seo-growth/entities-and-hubs";
+import { ANALYZER_PAGES, FREE_UTILITY_PAGES, GATED_TOOL_PAGES } from "@/content/seo-growth/analyzers-and-tools";
 import { absoluteMarkdownUrl, isMarkdownDocument } from "./paths";
 
 const INTRO =
@@ -268,7 +272,9 @@ function renderCalculatorDoc(platform: "tiktok" | "instagram"): string {
 }
 
 function renderResources(): string {
-  const posts = getAllPosts().filter((post) => post.section === "resources");
+  const posts = getAllPosts();
+  const resources = posts.filter((post) => post.section === "resources");
+  const blog = posts.filter((post) => post.section === "blog");
   return [
     "# Resources",
     "",
@@ -276,9 +282,13 @@ function renderResources(): string {
     "",
     canonicalLine("/resources"),
     "",
-    "## Articles",
+    "## Resources",
     "",
-    ...posts.map(articleLink),
+    ...resources.map(articleLink),
+    "",
+    "## Blog",
+    "",
+    ...blog.map(articleLink),
     "",
   ].join("\n");
 }
@@ -348,9 +358,48 @@ export function renderLlmsTxt(): string {
     "",
     ...pageLinks(),
     "",
-    "## Research hubs (HTML)",
+    "## Research hubs & company (HTML)",
     "",
-    ...[["/integrations", "Integrations"], ["/compare", "Comparisons"], ["/data", "Data"], ["/viral-index", "Virality index"], ["/glossary", "Glossary"], ["/use-cases", "Use cases"], ["/tools", "Tools"], ["/boards", "Boards"], ["/creators", "Creators"], ["/partners", "Partners"], ["/newsletter", "Newsletter"]].map(([path, label]) => `- [${label}](${absoluteUrl(path)})`),
+    ...[
+      ["/integrations", "Integrations"],
+      ["/compare", "Comparisons"],
+      ["/data", "Data hub"],
+      ["/data/viral-hooks", "Viral hooks dataset"],
+      ["/data/trending-hashtags", "Trending hashtags dataset"],
+      ["/viral-index", "Virality index"],
+      ["/glossary", "Glossary"],
+      ["/use-cases", "Use cases"],
+      ["/tools", "Tools"],
+      ["/boards", "Boards"],
+      ["/creators", "Creators"],
+      ["/partners", "Partners"],
+      ["/newsletter", "Newsletter"],
+      ["/about", "About ContHunt"],
+      ["/authors", "Authors"],
+      ["/editorial", "Editorial policy"],
+    ].map(([path, label]) => `- [${label}](${absoluteUrl(path)})`),
+    "",
+    "## Free tools & analyzers (HTML)",
+    "",
+    ...ANALYZER_PAGES.map((p) => `- [${p.h1}](${absoluteUrl(`/${p.slug}`)}): ${oneLine(p.metaDescription)}`),
+    ...FREE_UTILITY_PAGES.map((p) => `- [${p.h1}](${absoluteUrl(`/tools/${p.slug}`)}): ${oneLine(p.metaDescription)}`),
+    ...GATED_TOOL_PAGES.map((p) => `- [${p.h1}](${absoluteUrl(`/tools/${p.slug}`)}): ${oneLine(p.metaDescription)}`),
+    "",
+    "## Comparisons (HTML)",
+    "",
+    ...COMPARISON_PAGES.map((p) => `- [${p.h1}](${absoluteUrl(`/compare/${p.slug}`)}): ${oneLine(p.metaDescription)}`),
+    "",
+    "## Integrations (MCP)",
+    "",
+    ...INTEGRATION_PAGES.map((p) => `- [${p.name}](${absoluteUrl(`/integrations/${p.slug}`)}): ${oneLine(p.metaDescription)}`),
+    "",
+    "## Use cases (HTML)",
+    "",
+    ...USE_CASE_PAGES.map((p) => `- [${p.name}](${absoluteUrl(`/use-cases/${p.slug}`)}): ${oneLine(p.metaDescription)}`),
+    "",
+    "## Glossary (HTML)",
+    "",
+    ...GLOSSARY_TERMS.map((t) => `- [${t.term}](${absoluteUrl(`/glossary/${t.slug}`)}): ${oneLine(t.metaDescription)}`),
     "",
     "## Viral Now niches",
     "",
@@ -378,9 +427,11 @@ export function renderLlmsTxt(): string {
     "",
     `- [Documentation](${DOCS_URL}): product documentation.`,
     `- [MCP setup guide](${MCP_DOCS_URL}): connect an AI agent to the ContHunt MCP server.`,
+    `- [Skill integration guide](${SITE_URL}/docs/integrations/skill): install the ContHunt agent skill.`,
     `- [Privacy policy](${PRIVACY_URL})`,
     `- [Terms of service](${TERMS_URL})`,
     `- [Sitemap](${SITE_URL}/sitemap.xml)`,
+    `- [Video sitemap](${SITE_URL}/video-sitemap.xml)`,
     `- [Full Markdown export](${SITE_URL}/llms-full.txt)`,
     `- [Agent skill](${SITE_URL}/.well-known/skills/conthunt/SKILL.md)`,
     "",

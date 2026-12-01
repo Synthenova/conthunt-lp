@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
+import nicheMetaJson from "@/content/viral-now/niches.json";
 import { emdForHost, requestHost } from "@/lib/emd/host";
 import { isEmdLibraryPath } from "@/lib/emd/paths";
 import { acceptable, wantsMarkdown } from "@/lib/llm/accept";
@@ -15,6 +16,7 @@ import { CONTENT_SIGNAL } from "@/lib/llm/robots";
  * Only an explicit text/markdown Ask is rewritten. Serving a different article by User-Agent is not done.
  */
 
+const VIRAL_NOW_NICHES = new Set((nicheMetaJson as Array<{ slug: string }>).map((n) => n.slug));
 const SKIP_PREFIXES = ["/preview", "/_next", "/media", "/brand", "/v1", "/api", "/ingest", "/llm-md", "/blog/plates"];
 const ASSET_EXT = /\.(?:avif|css|gif|ico|jpeg|jpg|js|json|map|mjs|mp4|png|svg|txt|webm|webp|woff2?|xml)$/i;
 
@@ -113,6 +115,13 @@ export function proxy(request: NextRequest) {
 
   const pathname = normalizePath(request.nextUrl.pathname);
   if (isSkipped(pathname)) return NextResponse.next();
+
+  if (pathname === "/viral-now" && !isFlight(request)) {
+    const niche = request.nextUrl.searchParams.get("niche");
+    if (niche && VIRAL_NOW_NICHES.has(niche)) {
+      return NextResponse.redirect(new URL(`/viral-now/${niche}`, request.url), 308);
+    }
+  }
 
   const fromMarkdown = htmlPathFromMarkdown(pathname);
   if (fromMarkdown) {

@@ -122,7 +122,7 @@ The opening is where most of the lesson sits. [The 3-second rule](/resources/the
 
 Audience quality changes the brief even when attention looks fine. Read comments for the nouns people use. If you posted about a beginner mistake and the comments are from experts correcting edge cases, the video may have reached a neighboring audience. The fix is not "post more." The fix is a clearer subject in the first line so classification and human expectation match.
 
-To study public examples alongside your own analytics, [browse Viral Now](/viral-now).
+To study public examples alongside your own analytics, [browse Viral Now](/viral-now). Beyond the TikTok calculator, our [free creator tools hub](/tools) includes outlier, CPM/RPM, and Reels calculators for cross-platform checks.
 
 Saves and follows are quality signals when they show up around the right subject. A save suggests the viewer wanted the video later. A follow suggests they wanted the account, not only the clip. A buy is the commercial version of the same question, and TikTok analytics will not always show the purchase. If you sell elsewhere, match the post time to downstream orders in your own records. Do not invent a TikTok conversion rate the screen does not show.
 
@@ -142,7 +142,7 @@ Do not use a single outlier as the strategy. If one post in the illustrative tab
 
 Likes-only reviews fail in a specific way. The team optimizes for a tap that barely interrupts the viewer, then cannot explain why follows did not move. Put likes in the sheet. Do not chair the meeting with them.
 
-Posting-time debates fail the same way when they skip attention. A preferred hour cannot rescue an opening people leave. Check completion first. If completion is healthy and reach is narrow, then a distribution question, including timing, is worth a test. If completion is the weak column, timing is a distraction.
+Posting-time debates fail the same way when they skip attention. A preferred hour cannot rescue an opening people leave. Check completion first. If completion is healthy and reach is narrow, then a distribution question, including timing, is worth a test. If completion is the weak column, timing is a distraction. When your weekly workflow moves from one channel to tracking competitor accounts and brand chatter across platforms, see our breakdown of the [best social media monitoring tools](/blog/best-social-media-monitoring-tools).
 
 ## What should the weekly sheet contain?
 

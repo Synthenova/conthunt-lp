@@ -75,7 +75,9 @@ export function BlogCover({
   const fragRef = useRef<HTMLDivElement>(null);
   const [hover, setHover] = useState(false);
   const [inView, setInView] = useState(false);
+  const [everInView, setEverInView] = useState(priority);
   const playing = hover || inView;
+  const showFragment = priority || everInView;
 
   // Hover (pointer or keyboard focus) on the host card, in-view tracking.
   useEffect(() => {
@@ -99,7 +101,13 @@ export function BlogCover({
     host.addEventListener("focusin", focusIn);
     host.addEventListener("focusout", focusOut);
 
-    const io = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), { rootMargin: "240px" });
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        setInView(entry.isIntersecting);
+        if (entry.isIntersecting) setEverInView(true);
+      },
+      { rootMargin: "240px" },
+    );
     io.observe(el);
 
     return () => {
@@ -150,7 +158,7 @@ export function BlogCover({
         };
       });
     },
-    { scope: root, dependencies: [parallax, selfHost] },
+    { scope: root, dependencies: [parallax, selfHost, showFragment] },
   );
 
   return (
@@ -181,7 +189,7 @@ export function BlogCover({
           />
         </div>
       </div>
-      {fragment && (
+      {fragment && showFragment && (
         <div className="bc-stage">
           <div className="bc-anchor">
             <div ref={fragRef} className="bc-parallax">

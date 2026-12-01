@@ -29,7 +29,8 @@ export function SmoothScroll({ children }: { children: ReactNode }) {
   const [lenis, setLenis] = useState<Lenis | null>(null);
 
   useEffect(() => {
-    const mql = window.matchMedia(REDUCED_MOTION_QUERY);
+    const reducedMql = window.matchMedia(REDUCED_MOTION_QUERY);
+    const fineMql = window.matchMedia("(hover: hover) and (pointer: fine)");
     let instance: Lenis | null = null;
     const tick = (time: number) => instance?.raf(time * 1000);
 
@@ -51,9 +52,11 @@ export function SmoothScroll({ children }: { children: ReactNode }) {
       setLenis(null);
     };
 
-    const apply = () => (mql.matches ? stop() : start());
+    // Keep native touch scrolling on mobile/touchscreens; run Lenis only on fine-pointer desktops.
+    const apply = () => (reducedMql.matches || !fineMql.matches ? stop() : start());
     apply();
-    mql.addEventListener("change", apply);
+    reducedMql.addEventListener("change", apply);
+    fineMql.addEventListener("change", apply);
 
     // Webfonts change text metrics; re-measure triggers once they settle.
     let cancelled = false;
@@ -63,7 +66,8 @@ export function SmoothScroll({ children }: { children: ReactNode }) {
 
     return () => {
       cancelled = true;
-      mql.removeEventListener("change", apply);
+      reducedMql.removeEventListener("change", apply);
+      fineMql.removeEventListener("change", apply);
       stop();
     };
   }, []);

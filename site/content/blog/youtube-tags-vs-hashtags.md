@@ -108,6 +108,8 @@ Publish a Short by locking the title first, then the description, then hashtags,
 4. Open the tags field only if you have a misspelling or a tight synonym. A handful of those is the whole job. Leave the field sparse if you have none.
 5. Read the title aloud against the first spoken line. If they name different topics, fix the video or the title before you add another tag.
 
+To sanity-check engagement ratios and outlier multiples on the Shorts you compare, open ContHunt's [free short-form video tools](/tools).
+
 ContHunt can show public Shorts in a niche. You can see how other titles are written and which hashtags actually appear on videos a viewer can open. [How Deep Search works](/resources/how-deep-search-works). It watches 500 to 1,000 videos in under five minutes and returns a ranked answer with the videos as evidence. That is evidence of public packaging, not a writer for your tags field, and not a private keyword-volume report. It is not an overlay that types tags into Studio. An overlay product is a separate workflow from public-video research. Do not expect a public-video search to fill the hidden box with demand data it does not have.
 
 ## Which mix-ups are worth unlearning?
@@ -117,7 +119,7 @@ The mix-ups around YouTube tags and hashtags are mechanical, and each one has a 
 - Pasting hashtags into the tags field, # included, does not create a clickable label. Remove the # and keep the word only if it is a real variant. Otherwise delete it.
 - Pasting a tag list into the title makes the title unreadable and spends the title's character budget on words viewers experience as clutter. The title is the sentence. The hashtags are the labels.
 - Duplicating the same phrase in the title, the description, the hashtags, and the tags field does not multiply distribution. YouTube has already said the visible metadata does the discovery work, and that more than 60 hashtags causes every hashtag to be ignored.
-- Treating a suggestion or a generator list as proof of demand will fill both fields with phrases the video never says. Check any candidate against the footage and, when you have it, against search terms YouTube reports for your own channel. Another tool's list is not that report.
+- Treating a suggestion or a generator list as proof of demand will fill both fields with phrases the video never says. Check any candidate against the footage and, when you have it, against search terms YouTube reports for your own channel. Another tool's list is not that report. For a step-by-step method on reading real YouTube search demand instead of tag generators, see our guide to [YouTube trending searches](/blog/youtube-trending-searches).
 - Using a hashtag because it is popular on a different video, when this Short is about something else, is the misleading-metadata case. The label has to be about this upload.
 - Putting a space in a hashtag splits it. `#you tube` is not one label. Join the words or drop one of them.
 

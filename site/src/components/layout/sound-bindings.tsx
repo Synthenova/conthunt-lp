@@ -17,7 +17,7 @@
  */
 import type { PlayOptions } from "cuelume";
 import { useEffect } from "react";
-import { cue, HOVER_VOLUME, initSound } from "@/lib/sound";
+import { cue, HOVER_VOLUME, initSound, isSoundOn } from "@/lib/sound";
 
 const CHOICE =
   '[role="tab"],[role="radio"],[role="checkbox"],[role="switch"],[role="option"],[role="menuitemradio"],[aria-pressed],input[type="checkbox"],input[type="radio"]';
@@ -48,8 +48,11 @@ export function SoundBindings() {
     };
     const userDriven = () => performance.now() - lastInput < USER_WINDOW_MS;
 
+    const fine = window.matchMedia("(hover: hover) and (pointer: fine)");
+
     // Clicks: choices → select, everything else → tap. Disclosures are left to the observer.
     const onClick = (e: MouseEvent) => {
+      if (!isSoundOn()) return;
       const target = e.target as Element | null;
       if (!target || !(target instanceof Element)) return;
       const choice = target.closest(CHOICE);
@@ -61,33 +64,35 @@ export function SoundBindings() {
       if (choice) {
         const { prev, next } = selectedIndex(choice);
         const direction: PlayOptions["direction"] = prev >= 0 && next < prev ? "back" : "forward";
-        cue("select", { direction });
+        requestAnimationFrame(() => cue("select", { direction }));
         return;
       }
       const primary = el.classList.contains("bg-ink") || el.getAttribute("data-variant") === "primary";
       const input: PlayOptions["input"] = e.detail === 0 ? "keyboard" : "mouse";
-      cue("tap", { emphasis: primary ? "normal" : "subtle", input });
+      requestAnimationFrame(() => cue("tap", { emphasis: primary ? "normal" : "subtle", input }));
     };
 
-    // Disclosures: any aria-expanded flip shortly after user input.
-    const observer = new MutationObserver((records) => {
-      if (!userDriven()) return;
-      for (const r of records) {
-        const el = r.target as Element;
-        if (skip(el)) continue;
-        const now = el.getAttribute("aria-expanded");
-        if (now === r.oldValue) continue;
-        cue(now === "true" ? "open" : "close", { emphasis: "subtle" });
-        break; // one cue per batch
-      }
-    });
-    observer.observe(document.body, { subtree: true, attributes: true, attributeFilter: ["aria-expanded"], attributeOldValue: true });
+    // Disclosures: observe aria-expanded flips on fine-pointer desktops only to avoid mobile DOM-wide observer overhead.
+    let observer: MutationObserver | null = null;
+    if (fine.matches) {
+      observer = new MutationObserver((records) => {
+        if (!isSoundOn() || !userDriven()) return;
+        for (const r of records) {
+          const el = r.target as Element;
+          if (skip(el)) continue;
+          const now = el.getAttribute("aria-expanded");
+          if (now === r.oldValue) continue;
+          requestAnimationFrame(() => cue(now === "true" ? "open" : "close", { emphasis: "subtle" }));
+          break; // one cue per batch
+        }
+      });
+      observer.observe(document.body, { subtree: true, attributes: true, attributeFilter: ["aria-expanded"], attributeOldValue: true });
+    }
 
     // Hover on content cards (fine pointers only), once per entry.
-    const fine = window.matchMedia("(hover: hover) and (pointer: fine)");
     let hovered: Element | null = null;
     const onOver = (e: PointerEvent) => {
-      if (e.pointerType !== "mouse" || !fine.matches) return;
+      if (!isSoundOn() || e.pointerType !== "mouse" || !fine.matches) return;
       const card = (e.target as Element | null)?.closest?.(HOVER_CARDS) ?? null;
       if (card === hovered) return;
       hovered = card;
@@ -98,13 +103,14 @@ export function SoundBindings() {
     // Sliders: one subtle detent per step.
     const lastValue = new WeakMap<HTMLInputElement, number>();
     const onInput = (e: Event) => {
+      if (!isSoundOn()) return;
       const el = e.target as HTMLInputElement | null;
       if (!el || el.type !== "range" || skip(el)) return;
       const v = Number(el.value);
       const prev = lastValue.get(el);
       lastValue.set(el, v);
       if (prev === undefined || prev === v) return;
-      cue("select", { emphasis: "subtle", direction: v < prev ? "back" : "forward", volume: 0.8 }, 60);
+      requestAnimationFrame(() => cue("select", { emphasis: "subtle", direction: v < prev ? "back" : "forward", volume: 0.8 }, 60));
     };
 
     window.addEventListener("pointerdown", markInput, { capture: true, passive: true });
@@ -113,7 +119,7 @@ export function SoundBindings() {
     document.addEventListener("click", onClick);
     document.addEventListener("input", onInput, { passive: true });
     return () => {
-      observer.disconnect();
+      observer?.disconnect();
       window.removeEventListener("pointerdown", markInput, { capture: true });
       window.removeEventListener("keydown", markInput, { capture: true });
       window.removeEventListener("pointerover", onOver as EventListener);
