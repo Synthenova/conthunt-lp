@@ -53,6 +53,10 @@ Use actual returned video references in citations, never media_asset references.
   observation time stays NULL; version 0 does not establish original provider
   semantics. Sparse refreshes preserve omitted counts; newer explicit NULL clears
   a count.
+- `research_answers_v`: one row per Deep Search answer. `answer`, `label` and
+  `question_text` are text; `evidence` and `requirement_coverage` are jsonb, so
+  text functions such as left() need `evidence::text`; `supported_probability` is
+  numeric; `views`, `likes`, `shares` and `comments` are bigint.
 - `public_boards(id, title, slug, status)` and
   `public_board_items(public_board_id, content_item_id, rank, added_at,
   analysis_media_asset_id)`: select status = 'published'. The RLS
