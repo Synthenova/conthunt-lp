@@ -59,19 +59,19 @@ export interface IntegrationsHubCopy {
   readonly faqs: readonly IntegrationFaq[];
 }
 
-export const MCP_ENDPOINT = "https://mcp.conthunt.app/mcp" as const;
+export const MCP_ENDPOINT = "https://mcp.conthunt.app/" as const;
 export const MCP_SERVER_ROOT = "https://mcp.conthunt.app" as const;
 
 export const INTEGRATIONS_HUB: IntegrationsHubCopy = {
   seoTitle: "ContHunt Integrations: Hosted MCP for Video Research",
   metaDescription:
-    "Connect ContHunt hosted MCP server (mcp.conthunt.app/mcp) to Claude, Claude Code, Cursor, Codex, ChatGPT, Gemini, n8n, Zapier, and autonomous AI agents.",
+    "Connect ContHunt hosted MCP server (mcp.conthunt.app) to Claude, Claude Code, Cursor, Codex, ChatGPT, Gemini, n8n, Zapier, and autonomous AI agents.",
   eyebrow: "Integrations & MCP",
   h1: "Connect ContHunt to every AI assistant, coding agent, and workflow.",
   subtitle:
     "One hosted Streamable HTTP MCP server for TikTok, Instagram Reels, and YouTube Shorts research — included on every paid ContHunt plan starting at $25/mo billed yearly ($29/mo monthly), with browser OAuth sign-in and no API keys to paste into chat.",
   answerFirst:
-    "ContHunt exposes a single hosted Model Context Protocol (MCP) server at https://mcp.conthunt.app/mcp (also reachable at https://mcp.conthunt.app). Once connected and signed in through OAuth, any compatible client — including Claude, Claude Code, Cursor, Codex, ChatGPT, Gemini CLI, n8n, Zapier, and OpenClaw agents — can search public short-form videos across TikTok, Instagram Reels, and YouTube Shorts, inspect creator profiles, query saved boards via SQL, analyze individual videos, and run Deep Search investigations.",
+    "ContHunt exposes a single hosted Model Context Protocol (MCP) server at https://mcp.conthunt.app/ (https://mcp.conthunt.app/mcp is an alias for the same server). Once connected and signed in through OAuth, any compatible client — including Claude, Claude Code, Cursor, Codex, ChatGPT, Gemini CLI, n8n, Zapier, and OpenClaw agents — can search public short-form videos across TikTok, Instagram Reels, and YouTube Shorts, inspect creator profiles, query saved boards via SQL, analyze individual videos, and run Deep Search investigations.",
   endpointLabel: "Hosted MCP endpoint",
   endpointUrl: MCP_ENDPOINT,
   docsUrl: "/docs/integrations/mcp",
@@ -101,9 +101,9 @@ export const INTEGRATIONS_HUB: IntegrationsHubCopy = {
         "No. Hosted MCP access is included on all ContHunt paid plans starting with Pro ($25/mo billed yearly or $29/mo monthly) and during the 7-day free trial. Authentication uses standard OAuth sign-in in your browser, so you never paste raw tokens into prompts.",
     },
     {
-      question: "Should I use https://mcp.conthunt.app or https://mcp.conthunt.app/mcp?",
+      question: "Should I use https://mcp.conthunt.app/ or https://mcp.conthunt.app/mcp?",
       answer:
-        "Both URLs point to the same Cloudflare-hosted, OAuth-protected Streamable HTTP MCP server. Use https://mcp.conthunt.app/mcp for clients that expect an explicit /mcp path, or https://mcp.conthunt.app as shown in our CLI installation tabs.",
+        "Both URLs point to the same Cloudflare-hosted, OAuth-protected Streamable HTTP MCP server. https://mcp.conthunt.app/ is the main URL used across these setup guides; https://mcp.conthunt.app/mcp is an alias for clients that expect an explicit /mcp path.",
     },
     {
       question: "Which tools are available once ContHunt MCP is connected?",
@@ -131,13 +131,13 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     summary:
       "Give Claude, Cursor, Codex, ChatGPT, or custom agents live read access to public TikTok search results, creator profiles, engagement metrics, transcripts, and Deep Search reports through one hosted MCP endpoint.",
     answerFirst:
-      "ContHunt hosted MCP server at https://mcp.conthunt.app/mcp works as a ready-to-use TikTok MCP server with zero local scraping setup. After signing in through OAuth, your agent can call search, creator, video, analyze_video, deep_search, and query_saved_data to discover breakout TikTok videos, inspect hooks and pacing, and save winning references to ContHunt boards.",
+      "ContHunt hosted MCP server at https://mcp.conthunt.app/ works as a ready-to-use TikTok MCP server with zero local scraping setup. After signing in through OAuth, your agent can call search, creator, video, analyze_video, deep_search, and query_saved_data to discover breakout TikTok videos, inspect hooks and pacing, and save winning references to ContHunt boards.",
     setupSteps: [
       {
         title: "Add the hosted ContHunt MCP server to your client",
         detail:
-          "Use the universal add-mcp CLI or your client native MCP command to register https://mcp.conthunt.app/mcp as a Streamable HTTP server.",
-        code: "npx add-mcp https://mcp.conthunt.app/mcp --name conthunt",
+          "Use the universal add-mcp CLI or your client native MCP command to register https://mcp.conthunt.app/ as a Streamable HTTP server.",
+        code: "npx add-mcp https://mcp.conthunt.app/ --name conthunt",
       },
       {
         title: "Complete browser OAuth sign-in",
@@ -203,7 +203,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
       {
         question: "Can I cross-compare TikTok results with Reels and Shorts in the same MCP session?",
         answer:
-          "Yes. Because https://mcp.conthunt.app/mcp covers TikTok, Instagram Reels, and YouTube Shorts in one server, your agent can compare the same topic across all three feeds without switching connectors.",
+          "Yes. Because https://mcp.conthunt.app/ covers TikTok, Instagram Reels, and YouTube Shorts in one server, your agent can compare the same topic across all three feeds without switching connectors.",
       },
     ],
     relatedSlugs: ["mcp-instagram-reels", "mcp-youtube-shorts", "claude-code", "cursor"],
@@ -220,13 +220,13 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     summary:
       "Search public Instagram Reels by topic, inspect creator accounts, analyze script structure, and organize swipe-file boards directly from your AI assistant or coding agent.",
     answerFirst:
-      "ContHunt hosted MCP endpoint at https://mcp.conthunt.app/mcp serves as a production Instagram Reels MCP server requiring no Meta app review or local scraper maintenance. Once signed in with OAuth, your agent can discover public Reels, audit competitor profiles, save standout formats to boards, and run multi-video Deep Search reports.",
+      "ContHunt hosted MCP endpoint at https://mcp.conthunt.app/ serves as a production Instagram Reels MCP server requiring no Meta app review or local scraper maintenance. Once signed in with OAuth, your agent can discover public Reels, audit competitor profiles, save standout formats to boards, and run multi-video Deep Search reports.",
     setupSteps: [
       {
         title: "Register ContHunt MCP in your AI client",
         detail:
-          "Point your MCP client to https://mcp.conthunt.app/mcp over Streamable HTTP (or run npx add-mcp for automatic setup).",
-        code: "npx add-mcp https://mcp.conthunt.app/mcp --name conthunt",
+          "Point your MCP client to https://mcp.conthunt.app/ over Streamable HTTP (or run npx add-mcp for automatic setup).",
+        code: "npx add-mcp https://mcp.conthunt.app/ --name conthunt",
       },
       {
         title: "Authorize your ContHunt workspace via OAuth",
@@ -309,13 +309,13 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     summary:
       "Query public YouTube Shorts, inspect channel upload histories, analyze retention hooks, and compare Shorts formats against TikTok and Reels from one hosted MCP server.",
     answerFirst:
-      "ContHunt hosted MCP server at https://mcp.conthunt.app/mcp gives AI agents direct access to public YouTube Shorts discovery, channel lookups, single-video and long-video analysis, SQL queries over saved boards, and multi-video Deep Search — with no YouTube Data API quota management required.",
+      "ContHunt hosted MCP server at https://mcp.conthunt.app/ gives AI agents direct access to public YouTube Shorts discovery, channel lookups, single-video and long-video analysis, SQL queries over saved boards, and multi-video Deep Search — with no YouTube Data API quota management required.",
     setupSteps: [
       {
         title: "Connect the ContHunt hosted MCP server",
         detail:
-          "Add https://mcp.conthunt.app/mcp to Claude, Cursor, Codex, Gemini CLI, or any Streamable HTTP MCP client.",
-        code: "npx add-mcp https://mcp.conthunt.app/mcp --name conthunt",
+          "Add https://mcp.conthunt.app/ to Claude, Cursor, Codex, Gemini CLI, or any Streamable HTTP MCP client.",
+        code: "npx add-mcp https://mcp.conthunt.app/ --name conthunt",
       },
       {
         title: "Sign in to your ContHunt account",
@@ -398,7 +398,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     summary:
       "Add ContHunt as a custom remote MCP connector inside Claude.ai so Claude can search TikTok, Instagram Reels, and YouTube Shorts, query your saved boards, and draft scripts backed by real video evidence.",
     answerFirst:
-      "To connect ContHunt to Claude.ai, open Customize → Connectors → Add custom connector, name it ContHunt, paste https://mcp.conthunt.app/mcp (or https://mcp.conthunt.app), and complete OAuth sign-in. Claude immediately gains tools to search public short-form videos, audit creators, query saved boards via SQL, analyze hooks, and launch Deep Search investigations.",
+      "To connect ContHunt to Claude.ai, open Customize → Connectors → Add custom connector, name it ContHunt, paste https://mcp.conthunt.app/ (or its alias, https://mcp.conthunt.app/mcp), and complete OAuth sign-in. Claude immediately gains tools to search public short-form videos, audit creators, query saved boards via SQL, analyze hooks, and launch Deep Search investigations.",
     setupSteps: [
       {
         title: "Open Connectors in Claude.ai",
@@ -409,7 +409,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
         title: "Enter the ContHunt MCP server URL",
         detail:
           "Set the connector name to ContHunt and paste the hosted Streamable HTTP server URL below.",
-        code: "https://mcp.conthunt.app/mcp",
+        code: "https://mcp.conthunt.app/",
       },
       {
         title: "Sign in to ContHunt via OAuth",
@@ -463,7 +463,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
           "Yes, though each app stores its own OAuth session separately. Connect ContHunt once in Claude.ai Connectors and separately via claude mcp add inside Claude Code.",
       },
       {
-        question: "Why did opening https://mcp.conthunt.app/mcp in my browser show an error?",
+        question: "Why did opening https://mcp.conthunt.app/ in my browser show an error?",
         answer:
           "The MCP URL is an authenticated protocol endpoint for MCP clients, not a webpage. Browser GET requests return an HTTP 401 or 405 status by design — paste the URL inside Claude custom connector dialog instead.",
       },
@@ -487,13 +487,13 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     summary:
       "Wire TikTok, Instagram Reels, and YouTube Shorts intelligence straight into your Claude Code terminal workflow — ideal for growth engineers, indie hackers, and automated content pipelines.",
     answerFirst:
-      "Connect ContHunt to Claude Code by running `claude mcp add --transport http conthunt https://mcp.conthunt.app/mcp`, then running `/mcp` inside Claude Code to finish browser OAuth sign-in. Pair it with the ContHunt Agent Skill so Claude Code knows when to reuse SQL evidence versus run fresh searches or Deep Search.",
+      "Connect ContHunt to Claude Code by running `claude mcp add --transport http conthunt https://mcp.conthunt.app/`, then running `/mcp` inside Claude Code to finish browser OAuth sign-in. Pair it with the ContHunt Agent Skill so Claude Code knows when to reuse SQL evidence versus run fresh searches or Deep Search.",
     setupSteps: [
       {
         title: "Register the remote HTTP MCP server",
         detail:
           "Run the official Claude Code MCP add command in your terminal (matches https://conthunt.app/docs/integrations/mcp).",
-        code: "claude mcp add --transport http conthunt https://mcp.conthunt.app/mcp",
+        code: "claude mcp add --transport http conthunt https://mcp.conthunt.app/",
       },
       {
         title: "Authenticate inside Claude Code",
@@ -545,7 +545,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
       {
         question: "Does Claude Code need a local Node or Python MCP server process for ContHunt?",
         answer:
-          "No. ContHunt runs as a hosted Streamable HTTP MCP server at https://mcp.conthunt.app/mcp, so there is nothing to clone, compile, or keep running locally.",
+          "No. ContHunt runs as a hosted Streamable HTTP MCP server at https://mcp.conthunt.app/, so there is nothing to clone, compile, or keep running locally.",
       },
       {
         question: "What if /mcp shows ContHunt connected but searches fail?",
@@ -577,13 +577,13 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     summary:
       "Add ContHunt to ~/.cursor/mcp.json (or use the one-click Cursor deeplink in our docs) to pull live TikTok, Reels, and Shorts research directly into Cursor Agent chat.",
     answerFirst:
-      "To integrate ContHunt with Cursor, add `{\"mcpServers\":{\"conthunt\":{\"url\":\"https://mcp.conthunt.app/mcp\"}}}` to `~/.cursor/mcp.json` (or click the Install in Cursor deeplink at https://conthunt.app/docs/integrations/mcp) and complete the OAuth browser login. Cursor Agent can then search short-form videos, inspect creators, run SQL over saved boards, and generate content assets grounded in real clips.",
+      "To integrate ContHunt with Cursor, add `{\"mcpServers\":{\"conthunt\":{\"url\":\"https://mcp.conthunt.app/\"}}}` to `~/.cursor/mcp.json` (or click the Install in Cursor deeplink at https://conthunt.app/docs/integrations/mcp) and complete the OAuth browser login. Cursor Agent can then search short-form videos, inspect creators, run SQL over saved boards, and generate content assets grounded in real clips.",
     setupSteps: [
       {
         title: "Add ContHunt to ~/.cursor/mcp.json",
         detail:
           "Open your global Cursor MCP configuration file (~/.cursor/mcp.json) and add the ContHunt remote server entry, or use the one-click Install in Cursor button on /docs/integrations/mcp.",
-        code: "{\n  \"mcpServers\": {\n    \"conthunt\": {\n      \"url\": \"https://mcp.conthunt.app/mcp\"\n    }\n  }\n}",
+        code: "{\n  \"mcpServers\": {\n    \"conthunt\": {\n      \"url\": \"https://mcp.conthunt.app/\"\n    }\n  }\n}",
       },
       {
         title: "Reload MCP servers and sign in",
@@ -649,7 +649,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
       {
         question: "Does ContHunt MCP work in VS Code too?",
         answer:
-          "Yes. In VS Code, add `\"conthunt\": { \"type\": \"http\", \"url\": \"https://mcp.conthunt.app/mcp\" }` under `mcp.servers` and complete the OAuth login.",
+          "Yes. In VS Code, add `\"conthunt\": { \"type\": \"http\", \"url\": \"https://mcp.conthunt.app/\" }` under `mcp.servers` and complete the OAuth login.",
       },
     ],
     relatedSlugs: ["claude-code", "codex", "mcp-tiktok", "openclaw-agents"],
@@ -666,13 +666,13 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     summary:
       "Give OpenAI Codex CLI live access to TikTok, Instagram Reels, and YouTube Shorts search, creator audits, saved SQL boards, and Deep Search reports with native OAuth login.",
     answerFirst:
-      "To use ContHunt inside OpenAI Codex CLI, run `codex mcp add conthunt --url https://mcp.conthunt.app/mcp` followed by `codex mcp login conthunt`. Once authenticated, Codex can search short-form videos across TikTok, Instagram Reels, and YouTube Shorts, inspect saved ContHunt boards with SQL, analyze clips, and trigger Deep Search investigations.",
+      "To use ContHunt inside OpenAI Codex CLI, run `codex mcp add conthunt --url https://mcp.conthunt.app/` followed by `codex mcp login conthunt`. Once authenticated, Codex can search short-form videos across TikTok, Instagram Reels, and YouTube Shorts, inspect saved ContHunt boards with SQL, analyze clips, and trigger Deep Search investigations.",
     setupSteps: [
       {
         title: "Add ContHunt to Codex CLI",
         detail:
           "Register the hosted Streamable HTTP server with the exact codex mcp add command.",
-        code: "codex mcp add conthunt --url https://mcp.conthunt.app/mcp",
+        code: "codex mcp add conthunt --url https://mcp.conthunt.app/",
       },
       {
         title: "Authenticate with codex mcp login",
@@ -729,7 +729,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
       {
         question: "Can I add ContHunt to Codex using a natural-language prompt instead of CLI flags?",
         answer:
-          "Yes. As listed in /docs/integrations/mcp, you can paste `Add an MCP server named ContHunt at https://mcp.conthunt.app/mcp and sign in when asked.` directly into Codex.",
+          "Yes. As listed in /docs/integrations/mcp, you can paste `Add an MCP server named ContHunt at https://mcp.conthunt.app/ and sign in when asked.` directly into Codex.",
       },
       {
         question: "What happens if Codex calls ContHunt before I run codex mcp login?",
@@ -750,13 +750,13 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     category: "ai-assistant",
     seoTitle: "ContHunt + ChatGPT MCP Integration: Video Research",
     metaDescription:
-      "Connect ContHunt hosted MCP server (mcp.conthunt.app/mcp) to ChatGPT via custom remote MCP connectors to search TikTok, Instagram Reels, and YouTube Shorts.",
+      "Connect ContHunt hosted MCP server (mcp.conthunt.app) to ChatGPT via custom remote MCP connectors to search TikTok, Instagram Reels, and YouTube Shorts.",
     h1: "Bring live TikTok, Reels, and Shorts research into ChatGPT.",
     eyebrow: "AI Assistant · ChatGPT",
     summary:
       "Connect ContHunt hosted Streamable HTTP MCP endpoint to ChatGPT custom MCP connector support so ChatGPT can pull real short-form video metrics, hooks, and saved boards directly into your chats.",
     answerFirst:
-      "On ChatGPT plans that support custom remote MCP connectors (Connectors / Developer Mode), add a new remote MCP server named ContHunt pointing to https://mcp.conthunt.app/mcp and sign in with your ContHunt account via OAuth. ChatGPT can then run live TikTok, Instagram Reels, and YouTube Shorts searches, analyze specific video URLs, and inspect your saved ContHunt boards.",
+      "On ChatGPT plans that support custom remote MCP connectors (Connectors / Developer Mode), add a new remote MCP server named ContHunt pointing to https://mcp.conthunt.app/ and sign in with your ContHunt account via OAuth. ChatGPT can then run live TikTok, Instagram Reels, and YouTube Shorts searches, analyze specific video URLs, and inspect your saved ContHunt boards.",
     setupSteps: [
       {
         title: "Enable custom MCP connectors in ChatGPT settings",
@@ -767,7 +767,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
         title: "Point the connector to ContHunt hosted MCP URL",
         detail:
           "Name the connector ContHunt, select OAuth authentication, and enter the Streamable HTTP endpoint below.",
-        code: "https://mcp.conthunt.app/mcp",
+        code: "https://mcp.conthunt.app/",
       },
       {
         title: "Complete OAuth sign-in with your ContHunt account",
@@ -828,7 +828,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
       {
         question: "Can I use ContHunt in both ChatGPT and Codex CLI?",
         answer:
-          "Yes. Both connect to https://mcp.conthunt.app/mcp and share the same underlying ContHunt boards and credit pool once signed into the same account.",
+          "Yes. Both connect to https://mcp.conthunt.app/ and share the same underlying ContHunt boards and credit pool once signed into the same account.",
       },
     ],
     relatedSlugs: ["claude", "codex", "gemini", "mcp-tiktok"],
@@ -845,13 +845,13 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     summary:
       "Add ContHunt to Gemini CLI with one command and OAuth sign-in to search YouTube Shorts, TikTok, and Instagram Reels, query saved boards, and run Deep Search investigations.",
     answerFirst:
-      "Connect ContHunt to Gemini CLI by running `gemini mcp add --transport http -s user conthunt https://mcp.conthunt.app/mcp`, then running `/mcp auth conthunt` inside Gemini CLI to finish browser OAuth sign-in. Gemini immediately gains access to ContHunt short-form search, creator lookup, board SQL, video analysis, and Deep Search tools.",
+      "Connect ContHunt to Gemini CLI by running `gemini mcp add --transport http -s user conthunt https://mcp.conthunt.app/`, then running `/mcp auth conthunt` inside Gemini CLI to finish browser OAuth sign-in. Gemini immediately gains access to ContHunt short-form search, creator lookup, board SQL, video analysis, and Deep Search tools.",
     setupSteps: [
       {
         title: "Register ContHunt in Gemini CLI",
         detail:
           "Run the user-scoped Streamable HTTP MCP command from ContHunt live MCP documentation.",
-        code: "gemini mcp add --transport http -s user conthunt https://mcp.conthunt.app/mcp",
+        code: "gemini mcp add --transport http -s user conthunt https://mcp.conthunt.app/",
       },
       {
         title: "Authenticate inside Gemini CLI",
@@ -908,12 +908,12 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
       {
         question: "Can I use ContHunt with Google Agent Development Kit (ADK) or custom Gemini apps?",
         answer:
-          "Yes. Any Gemini framework supporting Streamable HTTP MCP clients with OAuth can connect to https://mcp.conthunt.app/mcp.",
+          "Yes. Any Gemini framework supporting Streamable HTTP MCP clients with OAuth can connect to https://mcp.conthunt.app/.",
       },
       {
         question: "Why did /mcp auth conthunt fail to finish?",
         answer:
-          "Check that the server URL is spelled exactly `https://mcp.conthunt.app/mcp` (or `https://mcp.conthunt.app`), keep the browser tab open until the OAuth callback confirms completion, and re-run `/mcp auth conthunt` without removing the server first.",
+          "Check that the server URL is spelled exactly `https://mcp.conthunt.app/` (or its alias, `https://mcp.conthunt.app/mcp`), keep the browser tab open until the OAuth callback confirms completion, and re-run `/mcp auth conthunt` without removing the server first.",
       },
       {
         question: "How much does ContHunt MCP cost with Gemini CLI?",
@@ -935,7 +935,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     summary:
       "Wire ContHunt hosted Streamable HTTP MCP endpoint into n8n AI Agent and MCP Client Tool nodes to run scheduled niche scans, creator checks, and board digests into Slack, Notion, or Sheets.",
     answerFirst:
-      "ContHunt connects to n8n through n8n built-in MCP Client Tool node using Streamable HTTP at https://mcp.conthunt.app/mcp — no custom scraper nodes or brittle third-party scraping glue required. Attach the MCP Client Tool to an n8n AI Agent node, schedule it on a cron trigger, and route structured short-form insights straight to Slack, Notion, Airtable, or email.",
+      "ContHunt connects to n8n through n8n built-in MCP Client Tool node using Streamable HTTP at https://mcp.conthunt.app/ — no custom scraper nodes or brittle third-party scraping glue required. Attach the MCP Client Tool to an n8n AI Agent node, schedule it on a cron trigger, and route structured short-form insights straight to Slack, Notion, Airtable, or email.",
     setupSteps: [
       {
         title: "Add an AI Agent + MCP Client Tool node in n8n",
@@ -946,7 +946,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
         title: "Configure Streamable HTTP for ContHunt MCP",
         detail:
           "Set the MCP Client Tool transport to HTTP Streamable and point the endpoint URL to ContHunt hosted MCP server.",
-        code: "https://mcp.conthunt.app/mcp",
+        code: "https://mcp.conthunt.app/",
       },
       {
         title: "Complete OAuth / Bearer credential setup",
@@ -992,12 +992,12 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
       {
         question: "Does ContHunt have a separate native n8n community node, or does it use MCP?",
         answer:
-          "ContHunt connects via n8n native MCP Client Tool node over Streamable HTTP (`https://mcp.conthunt.app/mcp`). You do not need to install an unverified third-party community node.",
+          "ContHunt connects via n8n native MCP Client Tool node over Streamable HTTP (`https://mcp.conthunt.app/`). You do not need to install an unverified third-party community node.",
       },
       {
         question: "Can I self-host n8n and still connect to ContHunt MCP?",
         answer:
-          "Yes. Both n8n Cloud and self-hosted n8n instances running a version with Streamable HTTP MCP Client support can connect to https://mcp.conthunt.app/mcp.",
+          "Yes. Both n8n Cloud and self-hosted n8n instances running a version with Streamable HTTP MCP Client support can connect to https://mcp.conthunt.app/.",
       },
       {
         question: "How do I avoid runaway credit spend in a scheduled n8n workflow?",
@@ -1024,7 +1024,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     summary:
       "Pair ContHunt hosted MCP server with Zapier Agents or MCP-enabled automation flows to turn short-form video trends and outlier checks into automated team alerts and content tickets.",
     answerFirst:
-      "ContHunt integrates with Zapier through hosted remote MCP (`https://mcp.conthunt.app/mcp`) inside MCP-compatible Zapier Agents and AI workflow setups — rather than a legacy trigger-only Zapier connector. Once connected with OAuth, your workflow can query TikTok, Instagram Reels, and YouTube Shorts, inspect saved ContHunt boards, and pass findings into Zapier business apps (Slack, Notion, Asana, ClickUp, HubSpot, or Google Sheets).",
+      "ContHunt integrates with Zapier through hosted remote MCP (`https://mcp.conthunt.app/`) inside MCP-compatible Zapier Agents and AI workflow setups — rather than a legacy trigger-only Zapier connector. Once connected with OAuth, your workflow can query TikTok, Instagram Reels, and YouTube Shorts, inspect saved ContHunt boards, and pass findings into Zapier business apps (Slack, Notion, Asana, ClickUp, HubSpot, or Google Sheets).",
     setupSteps: [
       {
         title: "Open Zapier Agents or your MCP-capable Zapier workflow",
@@ -1035,7 +1035,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
         title: "Add ContHunt as a remote MCP tool server",
         detail:
           "Enter ContHunt hosted Streamable HTTP endpoint below and authenticate through the OAuth flow with your ContHunt account.",
-        code: "https://mcp.conthunt.app/mcp",
+        code: "https://mcp.conthunt.app/",
       },
       {
         title: "Define the trigger and research scope",
@@ -1080,7 +1080,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
       {
         question: "Is ContHunt listed as a legacy Zapier app, or does it connect via MCP?",
         answer:
-          "ContHunt connects via its hosted remote MCP server (`https://mcp.conthunt.app/mcp`) rather than a legacy polling-only Zapier app. Check Zapier current MCP client support in your Zapier plan; for visual self-hosted or cloud MCP orchestration today, n8n MCP Client Tool is also a popular pairing.",
+          "ContHunt connects via its hosted remote MCP server (`https://mcp.conthunt.app/`) rather than a legacy polling-only Zapier app. Check Zapier current MCP client support in your Zapier plan; for visual self-hosted or cloud MCP orchestration today, n8n MCP Client Tool is also a popular pairing.",
       },
       {
         question: "Do I need an enterprise ContHunt tier for automated MCP workflows?",
@@ -1106,25 +1106,25 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
     category: "automation",
     seoTitle: "ContHunt + OpenClaw & AI Agents: Hosted Video MCP",
     metaDescription:
-      "Equip OpenClaw, OpenMausBot, Grok Bot, and custom autonomous AI agents with ContHunt hosted MCP server (mcp.conthunt.app/mcp) and official Agent Skill.",
+      "Equip OpenClaw, OpenMausBot, Grok Bot, and custom autonomous AI agents with ContHunt hosted MCP server (mcp.conthunt.app) and official Agent Skill.",
     h1: "Equip OpenClaw and autonomous AI agents with short-form video intelligence.",
     eyebrow: "Automation · Autonomous Agents",
     summary:
       "Give OpenClaw, OpenMausBot, Grok Bot, and custom MCP-native autonomous agents live TikTok, Instagram Reels, and YouTube Shorts discovery plus ContHunt official Agent Skill for disciplined research.",
     answerFirst:
-      "Connect ContHunt to OpenClaw or any MCP-compatible autonomous agent runtime by registering the Streamable HTTP server `https://mcp.conthunt.app/mcp` (or running `npx add-mcp https://mcp.conthunt.app/mcp --name conthunt`) and installing the official ContHunt Agent Skill from https://conthunt.app/docs/integrations/skill. The MCP server supplies the live tools, while the Skill teaches autonomous agents how to reuse saved SQL evidence, respect credit caps, and verify citations.",
+      "Connect ContHunt to OpenClaw or any MCP-compatible autonomous agent runtime by registering the Streamable HTTP server `https://mcp.conthunt.app/` (or running `npx add-mcp https://mcp.conthunt.app/ --name conthunt`) and installing the official ContHunt Agent Skill from https://conthunt.app/docs/integrations/skill. The MCP server supplies the live tools, while the Skill teaches autonomous agents how to reuse saved SQL evidence, respect credit caps, and verify citations.",
     setupSteps: [
       {
         title: "Register the hosted MCP server in your agent runtime",
         detail:
           "Use the universal MCP installer or paste the Streamable HTTP URL directly into your OpenClaw / autonomous agent MCP config.",
-        code: "npx add-mcp https://mcp.conthunt.app/mcp --name conthunt",
+        code: "npx add-mcp https://mcp.conthunt.app/ --name conthunt",
       },
       {
         title: "Install the ContHunt Agent Skill",
         detail:
           "Load the official ContHunt skill from https://conthunt.app/docs/integrations/skill so your autonomous agent automatically knows which ContHunt tool to pick (`query_saved_data` vs `search` vs `deep_search`) without repeating instructions every run.",
-        code: "Add an MCP server named ContHunt at https://mcp.conthunt.app/mcp and sign in when asked.",
+        code: "Add an MCP server named ContHunt at https://mcp.conthunt.app/ and sign in when asked.",
       },
       {
         title: "Complete one-time OAuth sign-in",
@@ -1170,7 +1170,7 @@ export const INTEGRATION_PAGES: readonly IntegrationPageSpec[] = [
       {
         question: "What is the difference between the ContHunt MCP server and the ContHunt Skill?",
         answer:
-          "The MCP server (`https://mcp.conthunt.app/mcp`) provides the executable tools (search, creator, boards, SQL, video analysis, Deep Search). The Skill (`/docs/integrations/skill`) is the operating manual that teaches autonomous agents when to reuse saved SQL data, how to pick platforms and date controls, and how to verify citations.",
+          "The MCP server (`https://mcp.conthunt.app/`) provides the executable tools (search, creator, boards, SQL, video analysis, Deep Search). The Skill (`/docs/integrations/skill`) is the operating manual that teaches autonomous agents when to reuse saved SQL data, how to pick platforms and date controls, and how to verify citations.",
       },
       {
         question: "Which autonomous agent platforms work with ContHunt MCP?",

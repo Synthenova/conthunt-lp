@@ -254,7 +254,62 @@ export function articleGraph(post: PostForSchema): JsonLdNode {
     ),
   ];
   if (video) nodes.push(videoObjectNode(video));
+  const faqs = post.body ? extractBodyFaqs(post.body) : [];
+  if (faqs.length >= 2) {
+    nodes.push({
+      "@type": "FAQPage",
+      "@id": `${url}#faq`,
+      mainEntity: faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+      })),
+    });
+  }
   return graph(...nodes);
+}
+
+/** Markdown inline syntax to plain text: links keep their label, emphasis and code marks are dropped. */
+function markdownToPlainText(md: string): string {
+  return md
+    .replace(/!\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/(\*\*|__)(.+?)\1/g, "$2")
+    .replace(/(\*|_)(.+?)\1/g, "$2")
+    .replace(/`([^`]+)`/g, "$1")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/**
+ * The visible FAQ of an article: the `## Frequently asked questions` (or `## FAQ`) section, one
+ * `### Question?` heading per question and the text under it as the answer. The section ends at the
+ * next `##` heading. Only headings that end in "?" count, so the schema mirrors what readers see.
+ */
+export function extractBodyFaqs(body: string): { question: string; answer: string }[] {
+  const lines = body.split("\n");
+  const start = lines.findIndex((l) => /^##\s+(frequently asked questions|faqs?)\s*$/i.test(l.trim()));
+  if (start === -1) return [];
+  const faqs: { question: string; answer: string }[] = [];
+  let current: { question: string; answer: string[] } | null = null;
+  const flush = () => {
+    if (!current) return;
+    const answer = markdownToPlainText(current.answer.join(" "));
+    if (current.question.endsWith("?") && answer) faqs.push({ question: current.question, answer });
+    current = null;
+  };
+  for (const line of lines.slice(start + 1)) {
+    if (/^##\s/.test(line) || /^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(line)) break;
+    const q = /^###\s+(.+?)\s*$/.exec(line);
+    if (q) {
+      flush();
+      current = { question: markdownToPlainText(q[1]), answer: [] };
+    } else if (current) {
+      current.answer.push(line);
+    }
+  }
+  flush();
+  return faqs;
 }
 
 /** /resources: CollectionPage with an ItemList of articles, the Blog, the publisher and a breadcrumb. */

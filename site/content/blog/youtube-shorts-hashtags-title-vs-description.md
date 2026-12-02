@@ -4,7 +4,7 @@ seoTitle: "YouTube Shorts Hashtags: Title or Description?"
 slug: youtube-shorts-hashtags-title-vs-description
 excerpt: "YouTube permits hashtags in either field. A description-first approach keeps the title readable, and YouTube may show up to three tags by it."
 date: "2026-08-25"
-updated: "2026-11-09"
+updated: "2026-12-02"
 category: Research
 readingMinutes: 9
 author: "ContHunt Team"
@@ -23,7 +23,9 @@ cover:
     badge: "Not a live test"
 ---
 
-YouTube lets creators put Shorts hashtags in the title or the description. Our practical default is the description, so the title stays a readable promise; it is an editorial preference, not a YouTube requirement or a proven click-through advantage. Both placements link to hashtag results, and YouTube may show up to three description hashtags by the title. YouTube does not say a title hashtag ranks higher. If a video or playlist has more than 60 hashtags, YouTube ignores every hashtag on that content. The [public search sample](/blog/youtube-shorts-public-search-benchmark-2026) did not test title hashtags against description hashtags.
+**Put YouTube Shorts hashtags in the description by default, and keep the title a readable sentence.** That is an editorial preference, not a YouTube rule. YouTube allows hashtags in both fields, both link to hashtag results, and up to three description hashtags may show by the title. If a Short has more than 60 hashtags, YouTube ignores all of them.
+
+The description default is not a proven click-through advantage, and YouTube does not say a title hashtag ranks higher. The 60-hashtag limit covers a video or a playlist. The [public search sample](/blog/youtube-shorts-public-search-benchmark-2026) did not test title hashtags against description hashtags.
 
 ## What does YouTube document about hashtag placement?
 
@@ -100,6 +102,28 @@ Here is illustrative arithmetic so the comparison has a shape. It is not a resul
 Do not "win" the test by changing the hook, the length, and the topic at the same time. That is three tests. You will not know which one moved the click-through.
 
 For examples to inspect by topic, [browse Viral Now](/viral-now).
+
+## Frequently asked questions
+
+### Do I put hashtags in the title or description of YouTube Shorts?
+
+Put them in the description by default. YouTube's help page says you can add hashtags to a title and a description, and both placements link to a hashtag results page, so this is an editorial choice rather than a rule. The description keeps the title a readable promise on the Shorts shelf and in search. Add one format hashtag to the title only if the title still reads as an ordinary sentence when the tag is there.
+
+### How many hashtags should I use on a YouTube Short?
+
+YouTube publishes no ideal count, so use a few accurate hashtags that describe this Short. The hard limit is volume: if a video has more than 60 hashtags, YouTube ignores every hashtag on it, not just the extras. Piling on tags also did not help in practice. In [ContHunt's 1,500-video 2026 benchmark](/blog/short-form-video-engagement-benchmark-2026), YouTube Shorts median views stayed flat across all hashtag buckets (953–1,026 views), from zero hashtags to 8 or more.
+
+### Do hashtags in the title of a YouTube Short rank higher?
+
+YouTube does not say they do. Its hashtag help page treats title and description hashtags the same way: both link to a results page of videos that share the label, and it publishes no sentence saying title hashtags rank higher. A crowded title can be harder to read on a phone, so the safer default is a clean title. If you want to know for your niche, run the paired test above on two similar Shorts.
+
+### Will hashtags in the description show above the title?
+
+Some of them can. YouTube says that out of all the hashtags in the description, up to three that are considered most engaging appear by the video title. The hashtags still stay in the description, and the video can still appear in search results. You do not choose which three are lifted, so put your most accurate tags first and keep the block short rather than relying on a long list to surface the right ones.
+
+### Are YouTube tags the same as hashtags?
+
+No. Hashtags are visible labels with a # in the title or description, and viewers can click them to open a results page. Tags are keywords in the separate Tags box in YouTube Studio, which viewers do not see, and YouTube's tag help says they mainly matter when a topic is commonly misspelled. The title-or-description question on this page only applies to hashtags. The full split is in [YouTube tags vs hashtags](/blog/youtube-tags-vs-hashtags).
 
 ## What order should Shorts metadata follow?
 

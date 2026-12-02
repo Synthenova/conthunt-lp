@@ -63,5 +63,5 @@ export const data: FooterContent = {
       ],
     },
   ],
-  copyright: "© 2024 ContHunt Inc. All rights reserved.",
+  copyright: "© 2024 Synthenova Enterprises LLP. All rights reserved.",
 };

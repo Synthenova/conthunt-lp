@@ -16,7 +16,11 @@ import TestimonialsSection from "@/components/sections/testimonials";
 import TrackingSection from "@/components/sections/tracking";
 
 /** The canonical lives here, not in the root layout, so the 404 page and other routes do not inherit "/". */
-export const metadata: Metadata = { alternates: markdownAlternate("/") };
+export const metadata: Metadata = {
+  alternates: markdownAlternate("/"),
+  // Site ownership check for backlinkexchange.org (homepage head only).
+  other: { "backlink-exchange-verification": "c2cbbbdcfd6e4e2ac93a9e3c0cb95301" },
+};
 
 /**
  * Home — section order per docs/revamp/PLAN.md §3. The hero is full-bleed; every

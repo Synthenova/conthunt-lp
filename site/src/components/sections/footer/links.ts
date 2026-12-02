@@ -151,10 +151,10 @@ export const FOOTER_LINKS_WITHOUT_DESTINATION = FOOTER_COLUMNS.flatMap((c) => c.
   .filter((l) => l.href === null)
   .map((l) => l.label);
 
-/** "© 2024 ContHunt Inc. All rights reserved." -> ["© 2026 ContHunt Inc.", "All rights reserved."] */
+/** "© 2024 Synthenova Enterprises LLP. All rights reserved." -> ["© 2026 Synthenova Enterprises LLP.", "All rights reserved."] */
 export function copyrightParts(now = new Date()): [string, string] {
   const year = String(Math.max(2026, now.getFullYear()));
   const text = data.copyright.replace(/\b20\d{2}\b/, year);
-  const match = text.match(/^(.*?\bInc\.)\s*(.*)$/);
+  const match = text.match(/^(.*?\b(?:Inc|LLP)\.)\s*(.*)$/);
   return match ? [match[1], match[2]] : [text, ""];
 }

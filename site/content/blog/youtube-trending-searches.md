@@ -4,7 +4,7 @@ slug: "youtube-trending-searches"
 excerpt: "Find YouTube search trends using four methods: Studio Trends tab, autocomplete, Google Trends, and public Shorts outlier scans, kept in separate columns."
 seoTitle: "YouTube Search Trends (2026): How to Find Trending Topics"
 date: "2026-02-18"
-updated: "2026-11-25"
+updated: "2026-12-02"
 category: "Guides"
 readingMinutes: 15
 author: "ContHunt Team"
@@ -22,7 +22,9 @@ cover:
     badge: "Same chart, not volume"
 ---
 
-There is no public dashboard that lists every YouTube search with an exact volume. Written by the ContHunt team. Trending YouTube searches, and the practical question of how to find top searches on YouTube, are clues from tools that measure different things. Start with the Trends tab in YouTube Studio when your channel can see it, because it reflects your audience. Autocomplete suggests phrases as you type and does not say how often they are searched. Google Trends compares relative interest on a scale of 0 to 100; select YouTube Search for YouTube queries or Web Search for Google queries. Neither is an exact volume report. Current YouTube results show what is already published, which is not proof of demand. Keep each clue in its own column. A relative score, a suggestion, and a page of videos do not add up to a monthly search count.
+**To find what people search for on YouTube, use four free clues: Studio's Trends tab, YouTube autocomplete, Google Trends set to YouTube Search, and a scan of current results and outlier Shorts.** No public tool shows exact YouTube search volumes. Each clue measures something different, so keep audience searches, wording, relative interest, and published videos in separate columns.
+
+Trending YouTube searches, and the practical question of how to find top searches on YouTube, are clues from tools that measure different things. The Trends tab in YouTube Studio reflects your audience when your channel can see it. Autocomplete suggests phrases without saying how often they are searched. Google Trends compares relative interest on a scale of 0 to 100; select YouTube Search for YouTube queries or Web Search for Google queries. Current YouTube results show what is already published, which is not proof of demand. A relative score, a suggestion, and a page of videos do not add up to a monthly search count.
 
 ## Search-based vs. browse-based trending topics on YouTube
 
@@ -104,6 +106,8 @@ Watch the videos long enough to see the promise they make in the title and the o
 
 Public view counts on those results are observations at the time you looked. They are not the search volume of the query, and they are not the uploader's retention. [YouTube Shorts analytics](/blog/youtube-shorts-analytics) explains how to read the reports on videos you own after you publish. It is not a way to open those reports on the videos sitting in someone else's results.
 
+To judge whether a public Short is unusual rather than ordinary, compare it with a baseline. In [ContHunt's 1,500-video 2026 benchmark](/blog/short-form-video-engagement-benchmark-2026), the median public YouTube Short across five commercial niches had 998 views, and the 90th percentile reached 29,277. To screen for Shorts outperforming their own channel's baseline, the [YouTube Shorts outlier finder](/tools/youtube-shorts-outlier-finder) runs inside ContHunt after sign-in. A breakout Short is still a publishing signal, not a search volume.
+
 ContHunt can organize public short-form examples from TikTok, Instagram Reels, and YouTube Shorts and compare visible creative choices. [How Deep Search works](/resources/how-deep-search-works). It watches 500 to 1,000 videos in under five minutes and returns a ranked answer with the videos as evidence. Use that when you want to see how a phrase shows up in public vertical video, including titles and openings. Do not use it as a substitute for the Trends tab, and do not describe public likes as a search volume. Another creator's private retention, audience demographics, and conversion data are not in a public video.
 
 ## How do you turn the clues into a brief?
@@ -124,6 +128,28 @@ For public examples to inspect, [browse Viral Now](/viral-now) or [compare ContH
 An illustrative brief, not a measured niche, shows the separation. Suppose the phrase is "choose a Shorts cover frame". Studio Trends, if the card is present, contributes one row. That row says whether the phrase or a neighbor appeared. The window is audience searches or Shorts gaps over the last 28 days. It also records when the phrase did not appear. Autocomplete contributes a row of suggested wordings and the stem that produced them, with no counts. Google Trends contributes a row such as "80 versus 40 on one chart, same region and dates, relative only". The results page contributes three public videos, their publish dates, and whether they show a frame being chosen or only talk about thumbnails in general. The promise row is a title and an opening that demonstrate the choice. None of those rows is allowed to borrow a number from another row.
 
 After you publish, judge the video with your own Analytics. Impressions and clicks speak to whether the packaging earned a watch from people who were shown it. Traffic source and the search terms YouTube reports speak to whether search was actually a path. Watch behavior speaks to whether the video satisfied the promise. A Google Trends curve will not update that judgment for you. A Trends score that stays high while your own search traffic stays absent is a mismatch. A Trends index and your video's own analytics are different evidence, even when YouTube Search is selected.
+
+## Frequently asked questions
+
+### How do I find trending topics for YouTube?
+
+Run four free checks and keep them separate. Open the Trends tab in YouTube Studio for your audience's top searches and Shorts content gaps over the last 28 days. Type the topic into YouTube search to collect autocomplete wording. Check Google Trends with YouTube Search selected for relative momentum by date and region. Then scan the current results and public outlier Shorts, using examples such as [Viral Now](/viral-now), to see what is already published.
+
+### Can I see exact YouTube search volume for a keyword?
+
+No public tool shows exact YouTube search volumes. Studio's Trends tab shows top searches and an audience interest level from very low to very high, not counts. Autocomplete does not disclose how often a phrase is searched. Google Trends shows relative interest on a 0 to 100 scale, normalized for the chosen region and dates. An ads volume report and Google Search Console describe other products. Do not quote any of these clues as a count of monthly YouTube searches.
+
+### Where can I see the top searches on YouTube?
+
+The closest official view is the Top searches card in YouTube Studio's Trends tab, which YouTube says is based on your audience and your saves over the last 28 days. It is a channel-level discovery aid, not a public list of every search. Availability is not universal: some insights are limited by country, language, and device, and some sections do not appear when there are no relevant videos. A missing topic is not proof nobody searches for it.
+
+### Does Google Trends show YouTube searches?
+
+Yes, if you select YouTube Search instead of Web Search. Google Trends then shows relative interest in YouTube searches on a 0 to 100 scale for the place and period you choose, not an absolute count. A 0 does not mean nobody searched, because low-volume terms display as 0. Compare terms only on the same chart, with the same region, dates, and search property, since 100 is the peak of that chart's own normalization.
+
+### Does YouTube autocomplete show the most popular searched keywords?
+
+Not reliably. Autocomplete suggests phrases as you type, and the list changes with every character in the stem, so it is useful for collecting the exact words viewers use. YouTube does not define the order of suggestions as a ranking by volume, and the box does not show search counts. Capture each suggestion with the stem that produced it, then check the phrase against Studio Trends or Google Trends before treating it as popular.
 
 ## Which mistakes turn clues into false volumes?
 

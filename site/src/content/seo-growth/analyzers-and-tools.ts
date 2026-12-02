@@ -67,6 +67,15 @@ export interface FormulaNote {
   readonly explanation: string;
 }
 
+/** Visible guide copy for a calculator page. Text may contain inline internal links as `[label](/path)`. */
+export interface ToolGuideSection {
+  readonly heading: string;
+  readonly paragraphs: readonly string[];
+  readonly steps?: readonly string[];
+  readonly bullets?: readonly string[];
+  readonly closing?: readonly string[];
+}
+
 export interface FreeUtilityPageSpec {
   readonly slug: string;
   readonly seoTitle: string;
@@ -76,6 +85,8 @@ export interface FreeUtilityPageSpec {
   readonly answerFirst: string;
   readonly formulaNotes: readonly FormulaNote[];
   readonly faqs: readonly ToolFaq[];
+  /** When present, the tool page renders these sections plus `faqs` (with FAQPage JSON-LD). */
+  readonly guide?: readonly ToolGuideSection[];
 }
 
 export type HookNiche =
@@ -634,26 +645,90 @@ export const FREE_UTILITY_PAGES: readonly FreeUtilityPageSpec[] = [
           "Identifies whether a Short broke out of the channel normal seed-test ceiling (3x+ = breakout outlier).",
       },
     ],
+    guide: [
+      {
+        heading: "How to use the YouTube Shorts engagement calculator",
+        paragraphs: [
+          "The calculator needs numbers that are public on any Short: views, likes and, if you want, comments. It works the same way for your own Shorts and for Shorts from channels you are researching.",
+        ],
+        steps: [
+          "Open the Short and copy its view count. Use the exact number when you can. A rounded counter like 12K makes small ratios less precise.",
+          "Enter the like count shown on the Short.",
+          "Add the comment count if you want comment-to-view and combined engagement. If you leave it blank, the calculator still returns like-to-view.",
+          "Compare your result with the 2026 sample medians printed under the calculator. Then repeat for several Shorts from the same channel, so you judge a pattern rather than one upload.",
+        ],
+      },
+      {
+        heading: "The formulas behind the numbers",
+        paragraphs: ["Each output is a percentage of views:"],
+        bullets: [
+          "Like-to-view ratio = (Likes ÷ Views) × 100",
+          "Comment-to-view ratio = (Comments ÷ Views) × 100",
+          "Engagement rate by views = ((Likes + Comments) ÷ Views) × 100",
+        ],
+        closing: [
+          "Views are the denominator because a Short can reach viewers through the Shorts feed, not only through subscriptions. Dividing by subscribers would make a small channel with one breakout Short look unrealistically strong and a large channel look weak. Shares are left out on purpose. In ContHunt's [2026 short-form engagement benchmark](/blog/short-form-video-engagement-benchmark-2026), public share counts were unavailable for all 500 sampled Shorts, so a likes-and-comments formula is the only one you can apply consistently to channels you do not own. The glossary entry on [engagement rate](/glossary/engagement-rate) covers the cross-platform version of the formula.",
+          "Example with illustrative numbers: a Short with 20,000 views, 500 likes and 40 comments has a like-to-view ratio of 2.50%, a comment-to-view ratio of 0.20% and an engagement rate by views of 2.70%.",
+        ],
+      },
+      {
+        heading: "How to interpret your result",
+        paragraphs: [
+          "ContHunt's 2026 benchmark sampled 500 public, English, non-ad YouTube Shorts across five commercial niches. They were published between 1 January and 16 November 2026 and extracted on 23 November 2026. Use its percentiles as a reference point, not a target:",
+        ],
+        bullets: [
+          "Below 0.98% like-to-view: the bottom quarter of the sample (25th percentile). Check whether the payoff matched what the hook promised.",
+          "0.98% to 3.12%: the middle half of the sample. The median was 1.77%.",
+          "3.12% to 5.57%: the top quarter. The benchmark notes that a 3.5% like-to-view ratio is above the 75th percentile on Shorts, while the same 3.5% sits below the median on TikTok and Instagram Reels.",
+          "Above 5.57%: the top 10% of sampled Shorts (90th percentile).",
+          "Comment-to-view: the median was 0.10% and the 90th percentile was 1.40%, based on the 230 sampled Shorts that had comment data.",
+        ],
+        closing: [
+          "Niche and length change the picture. In the same sample, median like-to-view ranged from 1.60% (Beauty & Skincare) to 2.07% (Tech & AI Tools), and Tech & AI Shorts had the highest comment-to-view median in the whole dataset at 0.66%. Longer Shorts also skewed higher: median like-to-view rose from 0.92% for clips under 15 seconds to 2.76% for clips of 60 seconds or more. The benchmark treats this as a correlation, not proof that longer is better.",
+        ],
+      },
+      {
+        heading: "Common mistakes",
+        paragraphs: [],
+        bullets: [
+          "Using TikTok or Reels benchmarks. In the same benchmark, median like-to-view was 1.77% on Shorts, 4.85% on TikTok and 5.20% on Instagram Reels, so a cross-platform threshold makes almost every Short look weak. If you post the same video on TikTok, run that version through the [TikTok engagement rate calculator](/tools/tiktok-engagement-rate-calculator) and compare each copy with its own platform's numbers.",
+          "Judging a Short too early. Ratios keep moving while views come in. The benchmark only included posts that were at least 7 days old for this reason.",
+          "Treating a high ratio on very few views as a win. On a Short with a few hundred views, a handful of likes moves the percentage by whole points. Read views and the ratio together.",
+          "Confusing engagement with reach. A strong like-to-view ratio says the people who watched approved. It does not say the Short broke out. Use the [viral outlier score calculator](/tools/viral-outlier-score-calculator) to compare its views with the channel's recent median.",
+          "Dividing by subscribers to judge creative. Subscriber-based rates can help when vetting a channel for a sponsorship. They do not tell you whether a hook or format worked.",
+        ],
+      },
+    ],
     faqs: [
       {
-        question: "What is the formula for YouTube Shorts engagement rate?",
+        question: "How do you calculate YouTube Shorts engagement rate?",
         answer:
-          "For public benchmarking, divide total public interactions by views: ((Likes + Comments) ÷ Views) × 100. If you are inspecting your own channel in YouTube Studio, you can also include private Shares in the numerator.",
+          "Divide likes plus comments by views and multiply by 100: ((Likes + Comments) ÷ Views) × 100. For a Short with 20,000 views, 500 likes and 40 comments, that is 2.70%. The calculator also shows like-to-view and comment-to-view separately, so you can see which interaction drives the rate.",
       },
       {
-        question: "Why are YouTube Shorts engagement rates often lower than TikTok engagement rates?",
+        question: "What is a good like-to-view ratio on YouTube Shorts?",
         answer:
-          "YouTube Shorts public math excludes shares (which TikTok displays publicly), and YouTube Shorts viewers often swipe continuously without tapping like as frequently as TikTok users. Always compare Shorts against Shorts benchmarks — not TikTok medians.",
+          "In ContHunt's 2026 benchmark of 500 public YouTube Shorts (extracted 23 November 2026), the median like-to-view ratio was 1.77%. The middle half of Shorts fell between 0.98% and 3.12%, and the top 10% were above 5.57%. Anything above about 3.1% was top-quarter for that sample. Compare within your niche where you can.",
       },
       {
-        question: "Does a high like-to-view ratio guarantee a Short will go viral?",
+        question: "Why are YouTube Shorts engagement rates lower than TikTok or Instagram Reels?",
         answer:
-          "No. YouTube Shorts distribution weights Viewed vs. Swiped Away and Average Percentage Viewed heavily. A high like-to-view ratio confirms audience satisfaction among people who watched, while views and outlier multiplier show whether the hook cleared feed retention.",
+          "In the same benchmark, median like-to-view was 1.77% on YouTube Shorts, 4.85% on TikTok and 5.20% on Instagram Reels. The data shows the gap but not its cause. The practical rule is to compare Shorts only with Shorts benchmarks rather than borrowing a TikTok or Reels threshold.",
       },
       {
-        question: "Should I evaluate YouTube Shorts by views or by subscribers?",
+        question: "Why doesn't the calculator include shares?",
         answer:
-          "Evaluate creative quality by views first, because most Shorts views come from non-subscribers on the Shorts shelf. Use engagement by subscribers only when vetting sponsorship reach.",
+          "Share counts were not publicly available for any of the 500 Shorts in ContHunt's 2026 benchmark, so a formula that needs shares cannot be applied to channels you don't own. Using likes and comments keeps your own Shorts and competitor Shorts on the same footing.",
+      },
+      {
+        question: "Should I calculate Shorts engagement by views or by subscribers?",
+        answer:
+          "Use views to judge creative performance, because a Short's audience is not limited to subscribers. Subscriber-based engagement can help when vetting a channel for a sponsorship, but it overstates small channels that have a single breakout Short.",
+      },
+      {
+        question: "Does a high engagement rate mean a Short went viral?",
+        answer:
+          "No. Engagement rate measures how viewers responded, not how far the Short travelled. A Short can have a high like-to-view ratio on modest views. To judge reach, compare its views with the channel's recent median using an outlier score, or with the 90th-percentile view count of 29,277 for Shorts in ContHunt's 2026 benchmark.",
       },
     ],
   },
@@ -693,26 +768,89 @@ export const FREE_UTILITY_PAGES: readonly FreeUtilityPageSpec[] = [
           "Checks whether the outlier genuinely reached cold non-follower audiences (values above 1.0x indicate net-new discovery beyond the follower base).",
       },
     ],
+    guide: [
+      {
+        heading: "How to use the outlier score calculator",
+        paragraphs: [
+          "You need two numbers: the target video's views and a baseline, which is the median views of the same account's recent posts. The follower count is optional.",
+        ],
+        steps: [
+          "Choose the platform the video was posted on. Calculate one platform at a time, because the same creator's TikTok and Reels baselines can be very different.",
+          "Collect the view counts of the account's last 10 posts in the same format. For example, use the last 10 Shorts, not a mix of Shorts and long videos.",
+          "Sort those numbers from lowest to highest. With 10 values, the median is the average of the 5th and 6th. With an odd number of values, it is the middle one. Enter it as the account median.",
+          "Enter the target video's views. Add the follower count if you also want a views-to-followers percentage.",
+          "Read the multiplier and its label. Repeat for the account's other recent top performers to see whether the breakout is a one-off or a pattern.",
+        ],
+      },
+      {
+        heading: "The formula",
+        paragraphs: [],
+        bullets: [
+          "Outlier score = Video views ÷ Account median views",
+          "Views-to-followers = (Video views ÷ Followers) × 100",
+        ],
+        closing: [
+          "Example with illustrative numbers: an account's last 10 posts have 1,200, 1,500, 1,800, 2,000, 2,200, 2,600, 3,000, 3,400, 4,100 and 95,000 views. The median is (2,200 + 2,600) ÷ 2 = 2,400. A new post with 12,000 views scores 12,000 ÷ 2,400 = 5.0×. The average of the same 10 posts is 11,680, which would make the new post look like an ordinary 1.0× result. That is why the calculator uses the median.",
+          "An [outlier video](/glossary/outlier-video) is defined against the account's own baseline, not its follower count, so the score works for accounts of any size.",
+        ],
+      },
+      {
+        heading: "How to interpret the score",
+        paragraphs: ["The calculator labels results with a practical rule of thumb. These are not platform rules:"],
+        bullets: [
+          "Below 1.0×: below baseline. The video did worse than a typical recent post from the account.",
+          "1.0× to 2.9×: at or above baseline. Normal variation lives here. A 1.5× post is good, but it is rarely enough to rebuild a content plan around.",
+          "3.0× and above: breakout. The topic, hook or format earned reach well beyond what the account normally gets, which makes it worth studying.",
+          "5× to 10× and higher: many research teams treat this as a strong breakout. Check that it was not driven by paid promotion or an outside share before you copy the format.",
+        ],
+        closing: [
+          "Views-to-followers adds context. Above 100% means the video was viewed more times than the account has followers, which usually points to distribution beyond the existing audience.",
+          "A relative score matters because raw view counts are extremely skewed. In ContHunt's [2026 short-form engagement benchmark](/blog/short-form-video-engagement-benchmark-2026), the 90th-percentile video had 71.9× the median views on TikTok, 25.7× on Instagram Reels and 29.3× on YouTube Shorts. Our [study of how many views counts as viral](/blog/how-many-views-is-viral-tiktok-reels-shorts-2026) found the TikTok average was 117.6× the median. A median-based score asks a fairer question: did this video beat what this account usually gets?",
+        ],
+      },
+      {
+        heading: "Common mistakes",
+        paragraphs: [],
+        bullets: [
+          "Using the average instead of the median. One old viral post inflates the average and hides genuine 3× to 5× winners, as the example above shows.",
+          "Mixing formats or platforms in the baseline. Keep the baseline to one format on one platform.",
+          "Scoring a video too early. A video posted yesterday is still collecting views, while the baseline posts have had weeks. Compare videos of similar age. ContHunt's benchmark only counted posts that were at least 7 days old.",
+          "Including pinned or promoted posts. Pinned evergreen videos and posts with paid promotion distort the baseline. Leave them out when you can identify them.",
+          "Using too few posts. With three or four posts, one result moves the median a lot. The calculator's input is built around the last 10.",
+          "Ignoring engagement. A breakout with a weak like-to-view ratio may have been carried by its hook rather than its payoff. For Shorts, check that side with the [YouTube Shorts engagement calculator](/tools/youtube-shorts-engagement-rate-calculator).",
+        ],
+      },
+    ],
     faqs: [
       {
-        question: "Why is a 3x outlier on a 10K-view account more useful than a 1x post on a 1M-view celebrity account?",
+        question: "How do you calculate a viral outlier score?",
         answer:
-          "A celebrity getting 1M views on a 1M-median account won mostly because of built-in fame. A smaller creator jumping from 10K median views to 90K views (9x outlier) won because the topic, hook, or format compelled cold viewers to stop scrolling.",
+          "Divide the video's views by the median views of the same account's recent posts: Outlier score = Video views ÷ Account median views. A video with 12,000 views on an account whose last 10 posts have a median of 2,400 views scores 5.0×.",
       },
       {
-        question: "How many recent videos should I include in the baseline calculation?",
+        question: "What outlier score counts as viral?",
         answer:
-          "Include 7 to 10 recent normal uploads from the same format (for example, Reels only or Shorts only). Exclude pinned videos older than 60 days and obviously paid/spark-ad posts if you can spot them.",
+          "The calculator labels 3× and above as a breakout. That is a practical rule of thumb, not a platform threshold. Below 1× is under the account's baseline, and 1× to 3× is normal-to-good variation. Many research teams treat 5× to 10× and above as a strong breakout.",
       },
       {
-        question: "Does this outlier formula work on TikTok, Instagram Reels, and YouTube Shorts?",
+        question: "Why use median views instead of average views?",
         answer:
-          "Yes. Median-based outlier multipliers normalize for platform scale and account size across all three short-form feeds.",
+          "Short-form views are heavily skewed, so one viral post can pull an account's average far above what a typical post gets. In ContHunt's 2026 benchmark, the average TikTok view count was 117.6 times the median. The median reflects a normal post and keeps the score honest.",
       },
       {
-        question: "How can I find outlier videos automatically instead of typing numbers by hand?",
+        question: "How many posts should I use for the baseline?",
         answer:
-          "Inside agent.conthunt.app (or via ContHunt MCP at https://mcp.conthunt.app/mcp), you can search niches across TikTok, Reels, and Shorts, inspect creator histories, and surface high-multiplier winners automatically.",
+          "The calculator asks for the median of the last 10 posts in the same format on the same platform. Fewer posts make the median jumpy. If an account posts often, a longer window of 15 to 30 posts smooths out more variance. Leave out pinned evergreen posts and anything you know was paid promotion.",
+      },
+      {
+        question: "Does the outlier score work on TikTok, Instagram Reels and YouTube Shorts?",
+        answer:
+          "Yes. The score compares an account with itself, so it works on any platform that shows public view counts. Calculate it separately for each platform, and don't compare a TikTok baseline with a Reels baseline.",
+      },
+      {
+        question: "Is a high outlier score more useful than a high view count?",
+        answer:
+          "For creative research, usually yes. A large account getting 1 million views on a 1 million median has a 1× post. A small account jumping from 10,000 median views to 90,000 has a 9× outlier, and that jump points to the topic, hook or format rather than to the size of the existing audience.",
       },
     ],
   },
@@ -752,26 +890,86 @@ export const FREE_UTILITY_PAGES: readonly FreeUtilityPageSpec[] = [
           "Models modern UGC performance retainers (base fee plus per-1,000-view bonus, optionally capped) used by consumer apps and SaaS teams.",
       },
     ],
+    guide: [
+      {
+        heading: "How to use the CPM and RPM calculator",
+        paragraphs: [
+          "The calculator multiplies your monthly views by a low and a high rate that you supply. It has no preset rates, so every output is only as good as the numbers you enter.",
+        ],
+        steps: [
+          "Choose the platform and type a niche label. The label helps you tell scenarios apart when you compare them; it does not change the math.",
+          "Enter your monthly views from your own analytics. For platform payouts, use the views that count for monetization rather than the public view counter, because the two can differ. Our [YouTube Shorts analytics guide](/blog/youtube-shorts-analytics) explains how views and engaged views differ on YouTube.",
+          "Enter a low and a high creator RPM. The most reliable source is your own payout history: divide earnings by the views for the same period and multiply by 1,000. On YouTube, RPM is one of the revenue metrics in YouTube Analytics.",
+          "Enter a low and a high sponsor CPM: the price per 1,000 views you charge, or are offered, for a sponsored video. Base it on your own past deals.",
+          "Read the monthly and annual ranges. Annual figures assume your monthly views stay the same, so rerun the numbers whenever your views change.",
+        ],
+      },
+      {
+        heading: "CPM vs RPM: the formulas",
+        paragraphs: ["The calculator uses two formulas, and you can reverse them to find your own rates:"],
+        bullets: [
+          "Creator payout = (Monthly views ÷ 1,000) × RPM",
+          "Sponsor value = (Monthly views ÷ 1,000) × CPM",
+          "RPM from past earnings = (Earnings ÷ Views) × 1,000",
+          "CPM from a deal = (Fee ÷ Views) × 1,000",
+        ],
+        closing: [
+          "The two rates measure different sides of the same transaction. YouTube's Analytics help defines RPM as how much a creator has earned per 1,000 views, calculated after YouTube's revenue share and including revenue from sources such as ads, channel memberships and YouTube Premium. For Shorts, RPM is based on engaged views. CPM is the advertiser's cost per 1,000 ad impressions before YouTube's revenue share. YouTube says RPM is lower than CPM for two reasons: RPM is calculated after its revenue share, and it includes all views, including ones that weren't monetized.",
+          "In this calculator, sponsor CPM means a brand's price per 1,000 views of a sponsored video. It is not a platform ad rate. The math is linear: at 500,000 monthly views, every $1.00 of RPM adds $500 a month ($6,000 a year), and every $1.00 of sponsor CPM adds $500 of sponsor value.",
+        ],
+      },
+      {
+        heading: "How to interpret the result",
+        paragraphs: ["Read the outputs as a range of scenarios, not a forecast."],
+        bullets: [
+          "The gap between low and high is your uncertainty. If the high payout is several times the low one, you don't know your rate well yet. Narrow it with more months of your own data.",
+          "Sponsor value prices all of your monthly views at your sponsor CPM. Real deals cover specific videos, so use it as a reference for what your audience is worth, not as expected income.",
+          "Payouts depend on eligibility. On YouTube, revenue from ads between videos in the Shorts Feed is pooled each month and allocated into a Creator Pool based on engaged views and music usage, and monetizing creators keep 45% of their allocated revenue. A public view count does not convert directly into dollars. See [how to monetize YouTube Shorts](/blog/how-to-monetize-youtube-shorts) for the current YouTube Partner Program paths.",
+          "Rates move. What a 1,000-view block is worth can change with audience country, niche, season and the program or deal the views are monetized through. A rate from one month or one channel won't necessarily hold for another.",
+        ],
+      },
+      {
+        heading: "Common mistakes",
+        paragraphs: [],
+        bullets: [
+          "Using someone else's RPM. A screenshot of another creator's rate reflects their audience, niche and program. Start from your own dashboard.",
+          "Confusing CPM with RPM. CPM is what an advertiser pays before the platform's share. RPM is what a creator earns after it. Putting a CPM into the RPM fields overstates payouts.",
+          "Using public views for payout math. Platforms pay on eligible views. On YouTube, views of non-original Shorts, artificial views from bots, and views of Shorts that don't follow the advertiser-friendly content guidelines are not eligible for Shorts revenue sharing.",
+          "Annualizing a spike. One viral month multiplied by 12 is not a forecast. Use a typical month. The [viral outlier score calculator](/tools/viral-outlier-score-calculator) helps you separate breakout videos from your baseline.",
+          "Ignoring other revenue. Platform payouts are one stream. Sponsorships, affiliate offers and products are priced differently, which is why the calculator keeps RPM and sponsor CPM separate.",
+        ],
+      },
+    ],
     faqs: [
       {
-        question: "What is the difference between CPM and RPM in short-form video?",
+        question: "What is the difference between CPM and RPM?",
         answer:
-          "CPM is the gross price per 1,000 views paid by a brand or advertiser. RPM is the net amount per 1,000 views earned by the creator after platform revenue shares and non-qualified views are accounted for.",
+          "CPM (cost per mille) is what an advertiser pays per 1,000 ad impressions; YouTube measures it before its revenue share. RPM (revenue per mille) is what a creator earns per 1,000 views after the platform's share, and on YouTube it counts all views, including ones that weren't monetized. For creators, RPM is the number that predicts payouts.",
       },
       {
-        question: "Why does the same 1,000,000 views earn wildly different amounts across creators?",
+        question: "How do I calculate my RPM?",
         answer:
-          "Audience geography (Tier-1 markets like US/UK/Canada vs lower-CPM regions), niche advertiser demand (B2B/finance/software vs broad entertainment), video length (60s+ eligibility on TikTok Creator Rewards), and monetization model (ad-share vs direct sponsor/UGC fee) all swing payouts by 10x or more.",
+          "Divide your earnings for a period by your views for the same period and multiply by 1,000: RPM = (Earnings ÷ Views) × 1,000. On YouTube, RPM is reported in YouTube Analytics, and for Shorts it is based on engaged views.",
       },
       {
-        question: "Are the preset CPM/RPM ranges in this calculator guaranteed platform rates?",
+        question: "How do I calculate CPM for a sponsored short-form video?",
         answer:
-          "No. Platforms do not publish fixed RPM tables and rates shift seasonally (for example, Q4 vs Q1). Treat presets purely as editable planning baselines and plug in your own observed dashboard RPM whenever available.",
+          "Divide the fee by the views the video received and multiply by 1,000: CPM = (Fee ÷ Views) × 1,000. Working the other way, a planned fee divided by expected views in thousands tells you the CPM you are effectively charging.",
       },
       {
-        question: "How do consumer apps and SaaS brands structure UGC creator CPM deals?",
+        question: "How much does YouTube Shorts pay per 1,000 views?",
         answer:
-          "Many teams combine a modest per-video base fee with a view-based CPM bonus (often capped per video) so creators are rewarded for producing true outlier hooks rather than low-effort volume.",
+          "Shorts ad revenue is not paid at a set rate per view. According to YouTube's Shorts monetization policies, revenue from ads in the Shorts Feed is pooled each month, allocated into a Creator Pool based on engaged views and music usage, and monetizing creators keep 45% of their allocated revenue. The RPM in your own YouTube Analytics is the reliable figure for your channel.",
+      },
+      {
+        question: "Why do two creators with the same views earn different amounts?",
+        answer:
+          "Payouts depend on which views are eligible, where viewers are, what advertisers pay to reach that audience, and which program or deal the views are monetized through. That is why the calculator asks for your own low and high rates instead of applying one number to everyone.",
+      },
+      {
+        question: "Are the calculator's results guaranteed?",
+        answer:
+          "No. The calculator multiplies your views by rates you enter. Actual eligibility, monetized views and deal terms vary, and annual figures assume your monthly views stay the same.",
       },
     ],
   },

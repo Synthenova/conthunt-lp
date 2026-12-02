@@ -518,6 +518,9 @@ function PlanResultCard({
               )}
             >
               <PlanGlyph plan={plan} size="lg" />
+              {/* A space keeps the decorative glyph letter and the name apart in extracted text
+                  ("C Creator", not "CCreator"); in this flex row it takes no room. */}
+              {" "}
               {plan.name}
             </h3>
           </div>
