@@ -134,3 +134,5 @@ Instagram Reels analytics is a comparison you can repeat. Use watch time, reach,
 [Get started]({{GET_STARTED_URL}}) by pulling public Reels that match the format you are about to reshoot. Then fill one row of the worksheet from your own insights before you film the next version.
 
 For cross-platform engagement rate medians across 1,500 public videos, see our [2026 short-form video engagement benchmark](/blog/short-form-video-engagement-benchmark-2026), or review [ContHunt plans and pricing](/pricing) if you track public Reels regularly.
+
+> **Spot outlier Reels as you browse:** Install the free [ContHunt Chrome Extension](/chrome-extension) ([Chrome Web Store](https://chromewebstore.google.com/detail/conthunt/olihnohflcccdaoadmoifeeoeohfdiif)) to see local 2×+ outlier badges, Top 3 highlights, and settled-median creator stats directly on Instagram Reels and TikTok profiles — no account required.

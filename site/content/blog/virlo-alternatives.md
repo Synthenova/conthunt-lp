@@ -4,7 +4,7 @@ slug: virlo-alternatives
 seoTitle: "Virlo & SortFeed Alternatives (2026): Pricing, Caps & Scope"
 excerpt: "Compare Virlo, SortFeed, Shortimize, Sandcastles.ai, and ContHunt for short-form outlier research across TikTok, Reels, and YouTube Shorts."
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-04
 category: Guides
 readingMinutes: 9
 author: "ContHunt Team"
@@ -22,7 +22,7 @@ All live pricing notes below were checked against public vendor pages on 23 Nove
 
 | Tool | Platforms | Core Workflow | Verified Pricing & Metering Notes |
 | --- | --- | --- | --- |
-| [ContHunt](/pricing) | TikTok, Instagram Reels, YouTube Shorts | Niche-wide public search, Deep Search analysis, saved boards, public tracking, and hosted [MCP server](/docs/integrations/mcp) | Pro $25/mo billed yearly ($29/mo monthly), Creator $63/mo yearly ($79/mo monthly), Research $119/mo yearly ($149/mo monthly); 7-day free trial; MCP included on all paid plans |
+| [ContHunt](/pricing) | TikTok, Instagram Reels, YouTube Shorts *(+ [Chrome extension](/chrome-extension) for Reels & TikTok)* | Free local 2×+ outlier Chrome extension, niche-wide search, Deep Search analysis, saved boards, tracking, and hosted [MCP server](/docs/integrations/mcp) | Chrome outlier lens $0 (no account); Pro $25/mo yearly ($29/mo), Creator $63/mo yearly ($79/mo), Research $119/mo yearly ($149/mo); 7-day free trial; MCP included |
 | [Virlo](https://virlo.ai/pricing) | TikTok, Instagram Reels, YouTube Shorts | Short-form trend discovery, research agents, Copilot, and automations | Starts at $49/mo with a 7-day free trial (Starter: 2,000 credits + $5 API credit; Pro: 12,000 credits + $50 API credit; Enterprise: 50,000 credits + $300 API credit) |
 | [Sort Feed](https://www.sortfeed.com/) | Instagram, TikTok, YouTube, Facebook Reels | Chrome extension that sorts an individual profile grid by views, likes, or outlier score; Sheets export & Sort Feed MCP | Free Chrome extension with post-sort cap on unpaid usage; paid tiers unlock deeper profile sorting and exports — confirm current price on Sort Feed |
 | [Shortimize](/blog/shortimize-alternatives) | TikTok, Instagram Reels, YouTube Shorts | Ongoing tracking of specific public accounts and videos in dashboards | Launch $99/mo, Scale $249/mo, Enterprise custom (MCP listed as add-on on Launch/Scale, included on Enterprise) |
@@ -37,7 +37,7 @@ Two friction points appear once you scale beyond occasional checks:
 1. **Sorting one profile at a time misses breakout small accounts.** If you only sort accounts you already follow, you never discover a 4,000-follower creator in your niche whose hook just hit 8x their normal views.
 2. **Raw view sorts surface two-year-old flukes.** Sorting a full grid by all-time views brings up old audio trends instead of formats working this month. Even on a $0 workflow, comparing a creator's last 12–15 posts against their **median views** (flagging 3x–5x recent outliers) beats sorting an entire archive.
 
-When you need to search across an entire niche on TikTok, Reels, and Shorts at once — and group winning hooks into shared boards for editors or clients — a dedicated cross-platform search tool like ContHunt or Virlo replaces opening 20 tabs by hand.
+If you still want fast in-browser outlier spotting without hitting SortFeed’s 25-post free cap, the free **[ContHunt Chrome Extension](/chrome-extension)** ([Chrome Web Store](https://chromewebstore.google.com/detail/conthunt/olihnohflcccdaoadmoifeeoeohfdiif)) overlays settled-median 2×+ outlier badges, Top 3 ranks, and creator stats locally on Instagram Reels and TikTok with no account required — and connects straight into AI hook breakdowns, boards, and niche-wide Deep Search when you outgrow single-profile browsing. See [ContHunt vs SortFeed](/compare/conthunt-vs-sortfeed) for the full breakdown.
 
 ## Where Virlo fits vs. where ContHunt fits
 
@@ -58,4 +58,4 @@ Whether you pick Virlo, SortFeed, Shortimize, or ContHunt, every public research
 
 [Get started]({{GET_STARTED_URL}}) with a 7-day free trial, or [compare ContHunt plans and pricing](/pricing) side by side.
 
-For direct head-to-head breakdowns, compare [ContHunt vs Virlo](/compare/conthunt-vs-virlo), [Shortimize vs Virlo](/compare/shortimize-vs-virlo), or browse all [short-form research tool comparisons](/compare).
+For direct head-to-head breakdowns, compare [ContHunt vs SortFeed](/compare/conthunt-vs-sortfeed), [ContHunt vs Virlo](/compare/conthunt-vs-virlo), [Shortimize vs Virlo](/compare/shortimize-vs-virlo), or browse all [short-form research tool comparisons](/compare).

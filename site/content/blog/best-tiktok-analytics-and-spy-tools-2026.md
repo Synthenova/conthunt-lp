@@ -4,7 +4,7 @@ slug: best-tiktok-analytics-and-spy-tools-2026
 seoTitle: "Best TikTok Analytics & Spy Tools (2026): Honest Comparison"
 excerpt: "Compare the 7 best TikTok analytics and spy tools in 2026 across organic hook research, TikTok Shop GMV, paid ads, and agency tracking with verified pricing."
 date: "2026-11-24"
-updated: "2026-11-24"
+updated: "2026-12-04"
 category: Guides
 readingMinutes: 11
 author: "Nirmal & ContHunt Research Team"
@@ -57,6 +57,7 @@ Why ContHunt stands out for TikTok research in 2026:
 
 - **Share-rate & outlier visibility:** Public TikTok share counts are one of the strongest viral separators we measured (top-10% TikToks doubled the median share-to-view rate of the bottom 90%, `0.35%` vs. `0.17%`). ContHunt surfaces public views, likes, comments, and shares alongside hook breakdowns so you do not chase empty view spikes.
 - **Native hosted MCP server on every paid plan:** Connect Claude Code, Cursor, or Codex directly to `https://mcp.conthunt.app/mcp` (see our [MCP documentation](/docs/integrations/mcp)) to run multi-platform searches, query your saved TikTok boards with SQL, or automate weekly niche briefs.
+- **Free Chrome extension for TikTok & Reels:** Install the [ContHunt Chrome Extension](/chrome-extension) ([Chrome Web Store](https://chromewebstore.google.com/detail/conthunt/olihnohflcccdaoadmoifeeoeohfdiif)) to see local 2×+ outlier badges, Top 3 highlights, and settled-median creator stats on TikTok and Instagram Reels profiles with no account required, then save and analyze hooks in the side panel.
 - **Cross-platform transfer:** Spots hooks breaking out on TikTok before competitors port them to Instagram Reels and YouTube Shorts — all inside one $25/month yearly workspace.
 
 **Pricing (Nov 2026):** Pro **$25/mo billed yearly** ($29/mo monthly; 2,000 Hunt + 6,000 AI credits, MCP included); Creator **$63/mo yearly** ($79/mo monthly); Research **$119/mo yearly** ($149/mo monthly). Every tier includes a **7-day free trial**.

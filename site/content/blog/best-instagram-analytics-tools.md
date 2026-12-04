@@ -239,3 +239,5 @@ A report that can say which label each sentence uses will survive a client who a
 [Get started]({{GET_STARTED_URL}}) by naming the access you actually have, then research the public Reels your Insights export cannot see.
 
 For current public engagement medians across Reels, TikTok, and Shorts before evaluating tools, see our [2026 short-form video engagement benchmark](/blog/short-form-video-engagement-benchmark-2026).
+
+> **Spot outlier Reels as you browse:** Install the free [ContHunt Chrome Extension](/chrome-extension) ([Chrome Web Store](https://chromewebstore.google.com/detail/conthunt/olihnohflcccdaoadmoifeeoeohfdiif)) to see local 2×+ outlier badges, Top 3 highlights, and settled-median creator stats directly on Instagram Reels and TikTok profiles — no account required.

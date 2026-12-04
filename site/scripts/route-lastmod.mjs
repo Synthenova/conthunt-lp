@@ -84,6 +84,7 @@ async function routes() {
     "/pricing": "pricing",
     "/support": "support",
     "/tools": "tools",
+    "/chrome-extension": "chrome-extension",
     "/tools/tiktok-engagement-rate-calculator": "tools/tiktok-engagement-rate-calculator",
     "/tools/instagram-engagement-rate-calculator": "tools/instagram-engagement-rate-calculator",
     "/integrations": "integrations",

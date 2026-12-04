@@ -86,6 +86,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     routeEntry(ROUTES.pricing),
     routeEntry(ROUTES.support),
     routeEntry(ROUTES.tools),
+    routeEntry(ROUTES.chromeExtension),
     routeEntry(ROUTES.tiktokCalculator),
     routeEntry(ROUTES.instagramCalculator),
     ...["/integrations", "/compare", "/data", "/data/viral-hooks", "/data/trending-hashtags", "/boards", "/creators", "/use-cases", "/glossary", "/newsletter", "/partners", "/viral-index", ...INTEGRATION_PAGES.map(p => `/integrations/${p.slug}`), ...COMPARISON_PAGES.map(p => `/compare/${p.slug}`), ...USE_CASE_PAGES.map(p => `/use-cases/${p.slug}`), ...GLOSSARY_TERMS.map(p => `/glossary/${p.slug}`), ...ANALYZER_PAGES.map(p => `/${p.slug}`), ...[...FREE_UTILITY_PAGES, ...GATED_TOOL_PAGES].map(p => `/tools/${p.slug}`)].map(routeEntry),

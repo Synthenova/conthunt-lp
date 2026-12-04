@@ -35,6 +35,7 @@ import { INTEGRATION_PAGES } from "@/content/seo-growth/integrations";
 import { COMPARISON_PAGES } from "@/content/seo-growth/comparisons";
 import { USE_CASE_PAGES, GLOSSARY_TERMS } from "@/content/seo-growth/entities-and-hubs";
 import { ANALYZER_PAGES, FREE_UTILITY_PAGES, GATED_TOOL_PAGES } from "@/content/seo-growth/analyzers-and-tools";
+import { CHROME_EXTENSION_PAGE } from "@/content/chrome-extension";
 import { absoluteMarkdownUrl, isMarkdownDocument } from "./paths";
 
 const INTRO =
@@ -45,6 +46,11 @@ const PAGE_BLURBS: { path: string; label: string; blurb: string }[] = [
   { path: "/pricing", label: "Pricing", blurb: "the three plans, yearly or monthly billing, and a calculator that estimates the research hours you get back." },
   { path: "/support", label: "Support", blurb: "how to reach support by email, what to include, and help topics." },
   { path: "/viral-now", label: "Viral Now", blurb: "the top viral short-form videos across the published niches." },
+  {
+    path: "/chrome-extension",
+    label: "Chrome Extension",
+    blurb: "free Instagram Reels and TikTok outlier Chrome extension with local 2x+ badges, Top 3 highlights, side-panel AI breakdowns, and board chat.",
+  },
   {
     path: "/tools",
     label: "Free Creator Tools",
@@ -102,6 +108,7 @@ function productFacts(nicheCount: number): string[] {
     `- Viral Now: a public page of top-performing short-form videos across ${nicheCount} niches, with up to ${BOARD_SIZE} ranked videos per niche.`,
     "- Tracking: follow public accounts and selected videos, and keep daily cumulative snapshots to review competitor growth.",
     "- AI boards: save and organize videos from your research.",
+    `- Chrome extension: free local 2x+ outlier badges, Top 3 highlights, and creator stats on Instagram Reels and TikTok with no account required (${CHROME_EXTENSION_PAGE.installUrl}); sign in for 1-click Save, AI Analysis, Ask over boards, and Instagram Collect.`,
     `- MCP server: AI agents can use ContHunt through the hosted MCP server at ${MCP_SERVER_URL}. Sign-in is with a ContHunt account.`,
     `- App: ${APP_URL}`,
   ];
@@ -271,6 +278,38 @@ function renderCalculatorDoc(platform: "tiktok" | "instagram"): string {
   ].join("\n");
 }
 
+function renderChromeExtension(): string {
+  return [
+    `# ${CHROME_EXTENSION_PAGE.h1}`,
+    "",
+    `> ${CHROME_EXTENSION_PAGE.subtitle}`,
+    "",
+    canonicalLine(CHROME_EXTENSION_PAGE.path),
+    `Chrome Web Store: ${CHROME_EXTENSION_PAGE.installUrl}`,
+    `Version: ${CHROME_EXTENSION_PAGE.version}`,
+    "",
+    "## Free in your browser (no account required)",
+    "",
+    ...CHROME_EXTENSION_PAGE.freeFeatures.map((f) => `- **${f.title}**: ${f.detail}`),
+    "",
+    "## With a ContHunt account (side panel)",
+    "",
+    ...CHROME_EXTENSION_PAGE.accountFeatures.map((f) => `- **${f.title}**: ${f.detail}`),
+    "",
+    "## How outlier scoring works",
+    "",
+    ...CHROME_EXTENSION_PAGE.methodology.map((m) => `- ${m}`),
+    "",
+    "## Permissions and privacy",
+    "",
+    ...CHROME_EXTENSION_PAGE.permissions.map((p) => `- **${p.title}**: ${p.detail}`),
+    "",
+    "## FAQ",
+    "",
+    ...CHROME_EXTENSION_PAGE.faqs.flatMap((f) => [`### ${f.question}`, "", f.answer, ""]),
+  ].join("\n");
+}
+
 function renderResources(): string {
   const posts = getAllPosts();
   const resources = posts.filter((post) => post.section === "resources");
@@ -312,6 +351,7 @@ export function renderMarkdown(htmlPath: string): string | null {
   if (htmlPath === "/pricing") return renderPricing();
   if (htmlPath === "/support") return renderSupport();
   if (htmlPath === "/viral-now") return renderViralNow();
+  if (htmlPath === "/chrome-extension") return renderChromeExtension();
   if (htmlPath === "/tools") return renderTools();
   if (htmlPath === "/tools/tiktok-engagement-rate-calculator") return renderCalculatorDoc("tiktok");
   if (htmlPath === "/tools/instagram-engagement-rate-calculator") return renderCalculatorDoc("instagram");
@@ -446,6 +486,7 @@ export function renderLlmsFull(): string {
     "/",
     "/pricing",
     "/support",
+    "/chrome-extension",
     "/tools",
     "/tools/tiktok-engagement-rate-calculator",
     "/tools/instagram-engagement-rate-calculator",

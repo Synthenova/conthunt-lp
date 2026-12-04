@@ -161,4 +161,6 @@ A Reel that gets watched is easy to understand immediately and specific enough t
 
 [Get started]({{GET_STARTED_URL}}) with a search on the single format you will film this week. Save the public openings that state the topic immediately, and write your version before you scroll any further.
 
-For a broader research workflow, [compare ContHunt plans](/pricing).
+For a broader research workflow, [compare ContHunt plans](/pricing) or see [how to find outlier Instagram Reels and TikToks](/blog/how-to-find-outlier-instagram-reels-and-tiktoks).
+
+> **Spot outlier Reels as you browse:** Install the free [ContHunt Chrome Extension](/chrome-extension) ([Chrome Web Store](https://chromewebstore.google.com/detail/conthunt/olihnohflcccdaoadmoifeeoeohfdiif)) to see local 2×+ outlier badges, Top 3 highlights, and settled-median creator stats directly on Instagram Reels and TikTok profiles — no account required.

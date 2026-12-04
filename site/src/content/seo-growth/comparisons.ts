@@ -55,11 +55,11 @@ export const COMPARISONS_UPDATED = "2026-11-24" as const;
 export const COMPARISONS_HUB: ComparisonsHubCopy = {
   seoTitle: "Compare Short-Form Video Research Tools (2026) | ContHunt",
   metaDescription:
-    "Side-by-side 2026 comparisons of ContHunt, Shortimize, Virlo, Kalodata, 1of10, FastMoss, vidIQ, and Exolyt — verified pricing, coverage, and MCP.",
+    "Side-by-side 2026 comparisons of ContHunt, SortFeed, Snowball, Shortimize, Virlo, Kalodata, 1of10, FastMoss, vidIQ, and Exolyt.",
   eyebrow: "Tool Comparisons · Updated Nov 2026",
   h1: "Honest comparisons of short-form video intelligence tools.",
   subtitle:
-    "Compare platform coverage, pricing tiers, TikTok Shop depth, YouTube packaging workflows, and hosted MCP access across 10 major creator and brand research tools — verified on 2026-11-24.",
+    "Compare platform coverage, Chrome extensions, pricing tiers, TikTok Shop depth, YouTube packaging workflows, and hosted MCP access across 12 major creator and brand research tools.",
   methodologyNote:
     "Every comparison below separates verified product scope from hype: we state plainly when a rival is stronger for TikTok Shop GMV estimates, automated UGC payouts, enterprise TikTok social listening, or long-form YouTube thumbnail packaging. Pricing reflects public USD tiers verified on 2026-11-24; confirm current regional pricing on each vendor site.",
   updated: COMPARISONS_UPDATED,
@@ -912,6 +912,170 @@ export const COMPARISON_PAGES: readonly ComparisonPageSpec[] = [
       },
     ],
     relatedSlugs: ["conthunt-vs-shortimize", "shortimize-vs-virlo", "conthunt-vs-kalodata"],
+  },
+  {
+    slug: "conthunt-vs-sortfeed",
+    updated: "2026-12-04",
+    leftName: "ContHunt",
+    rightName: "SortFeed",
+    seoTitle: "ContHunt vs SortFeed (2026): Outlier Extensions Compared",
+    metaDescription:
+      "Compare ContHunt Chrome Extension vs SortFeed in 2026: free outlier caps, Instagram & TikTok scoring, CSV exports, AI breakdowns, and MCP.",
+    h1: "ContHunt vs SortFeed (2026): free outlier lens + AI research vs profile sorting & exports.",
+    verdictSummary:
+      "SortFeed is built for sorting an individual Instagram, TikTok, YouTube, or Facebook profile grid and exporting sorted lists to CSV or Google Sheets (with a 25-post free cap and ~$12/mo yearly paid plans). ContHunt pairs a free, no-account Instagram Reels & TikTok outlier Chrome extension with AI hook breakdowns, shared boards, cross-platform Deep Search, and hosted MCP.",
+    bestFor: {
+      left: "Creators, agencies, and strategists who want free local 2x+ outlier badges on Instagram Reels and TikTok without a 25-post paywall, plus AI hook/timeline/transcript breakdowns, Ask chat over boards, niche-wide Deep Search, and hosted MCP.",
+      right: "Users whose primary workflow is sorting known Instagram, TikTok, YouTube, or Facebook profiles by views/likes, bulk downloading clips, or exporting sorted rows straight into Google Sheets or CSV.",
+      conthunt: "Start free with the local Reels & TikTok Chrome outlier lens, then upgrade to ContHunt Pro ($25/mo yearly) for AI hook analysis, shared boards, Deep Search, and hosted MCP.",
+    },
+    comparisonRows: [
+      {
+        dimension: "Chrome extension platforms",
+        left: "Instagram Reels & TikTok in Chrome (plus YouTube Shorts in the ContHunt web app and MCP)",
+        right: "Instagram, TikTok, YouTube, and Facebook in Chrome",
+        conthunt: "Reels + TikTok in-browser lens; TikTok + Reels + Shorts across web Deep Search & MCP",
+      },
+      {
+        dimension: "Free extension tier & caps",
+        left: "Free local 2x+ outlier badges, Top 3 ranks, creator stats bar, and viewer badge with no account required",
+        right: "Free tier capped at latest 25 posts (or 7 days) before requiring a paid upgrade",
+        conthunt: "100% local in-browser lens sends nothing to ContHunt and has no 25-post paywall",
+      },
+      {
+        dimension: "Outlier baseline methodology",
+        left: "Settled median of recent videos >72h old with pinned posts excluded; flags 2x+ median",
+        right: "Profile grid sort by views, likes, engagement, or outlier score across loaded posts",
+        conthunt: "Excluding <72h uploads and pinned posts prevents stale pins from distorting the median",
+      },
+      {
+        dimension: "Bulk downloads & Sheets/CSV export",
+        left: "Saves clips into ContHunt Inbox/boards (queryable via SQL in MCP); not a bulk MP4 downloader or Google Sheets exporter",
+        right: "Built-in bulk video downloads, transcription, and CSV / Google Sheets export on paid plans",
+        conthunt: "Choose SortFeed if bulk MP4 downloads or direct Google Sheets export is your main requirement",
+      },
+      {
+        dimension: "AI hook breakdown & board Q&A",
+        left: "Side-panel Analysis (hook, why it works, timeline, transcript) + Ask chat over saved boards + niche-wide Deep Search",
+        right: "Transcription and SortFeed MCP on paid tiers; focused on profile-level sorting rather than niche-wide Deep Search",
+        conthunt: "Moves straight from spotting an outlier on a grid to full hook analysis and script ideation",
+      },
+      {
+        dimension: "Paid pricing (verified Dec 2026)",
+        left: "Extension outlier lens is $0; ContHunt Pro $25/mo billed yearly ($29/mo monthly) with 7-day free trial and hosted MCP",
+        right: "Paid tiers around $12/mo billed yearly or $19/mo monthly (verify live checkout rate on sortfeed.com)",
+        conthunt: "SortFeed is cheaper if you only need grid sorting/CSV; ContHunt replaces both the extension and a separate $49-$99/mo research suite",
+      },
+    ],
+    pricingNote:
+      "Verified on 2026-12-04: ContHunt's Chrome extension outlier lens is free with no account required; paid ContHunt workspaces start at $25/mo billed yearly ($29/mo monthly) with a 7-day free trial and hosted MCP included. SortFeed offers a free tier capped at 25 posts/7 days and paid tiers around $12/mo billed yearly ($19/mo monthly). Confirm live pricing on sortfeed.com.",
+    whereContHuntFits:
+      "If you only want to sort a few known profiles and dump rows into Google Sheets or download MP4s, SortFeed is a proven lightweight utility. If you hit SortFeed's 25-post free cap or want to go beyond sorting — breaking down why an outlier's hook worked, chatting across a swipe file, discovering small breakout creators via niche-wide Deep Search, and querying saved boards from Claude via MCP — ContHunt's free Chrome extension plus workspace handles the full loop.",
+    faqs: [
+      {
+        question: "Does the ContHunt Chrome Extension have a 25-post free limit like SortFeed?",
+        answer:
+          "No. ContHunt's free local outlier lens (2x+ badges, Top 3 highlights, creator stats bar, and video viewer badge) calculates directly in your browser on Instagram Reels and TikTok with no account required and no 25-post paywall.",
+      },
+      {
+        question: "When is SortFeed the better choice over ContHunt?",
+        answer:
+          "SortFeed is the better fit if you specifically need Facebook or YouTube in-browser grid sorting, bulk MP4 downloads, or one-click CSV and Google Sheets exports at around $12/mo yearly without needing AI video analysis or niche-wide Deep Search.",
+      },
+      {
+        question: "Can I use ContHunt's Chrome extension and SortFeed together?",
+        answer:
+          "Yes, though running two overlay extensions on the same Instagram or TikTok tab can clutter the grid. Most teams keep ContHunt on for free outlier spotting, saving to boards, and side-panel AI breakdowns, and only toggle another exporter when they need a spreadsheet dump.",
+      },
+      {
+        question: "Do both ContHunt and SortFeed offer MCP access?",
+        answer:
+          "Yes. SortFeed offers SortFeed MCP on supported paid tiers, while ContHunt includes its hosted MCP server (https://mcp.conthunt.app/mcp) with SQL board reads, Deep Search, and saved extension clips on every paid plan starting at $25/mo yearly.",
+      },
+    ],
+    relatedSlugs: ["conthunt-vs-snowball", "conthunt-vs-virlo", "conthunt-vs-shortimize"],
+  },
+  {
+    slug: "conthunt-vs-snowball",
+    updated: "2026-12-04",
+    leftName: "ContHunt",
+    rightName: "Snowball",
+    seoTitle: "ContHunt vs Snowball (2026): Reels, TikTok & AI Chat",
+    metaDescription:
+      "Compare ContHunt vs Snowball in 2026: Instagram Reels + TikTok + Shorts coverage, free local outlier badges, board chat vs Snowchat, and MCP.",
+    h1: "ContHunt vs Snowball (2026): cross-platform research & MCP vs TikTok-only Snowchat.",
+    verdictSummary:
+      "Snowball pairs a TikTok-focused Chrome extension with Snowchat ('Claude for TikTok') to chat over saved TikTok research. ContHunt covers both Instagram Reels and TikTok in Chrome (with a free no-account outlier lens), adds YouTube Shorts across its web app, lets you Ask over saved boards in the side panel, and connects your library directly to Claude, Cursor, or Codex via hosted MCP.",
+    bestFor: {
+      left: "Creators and teams publishing across Instagram Reels, TikTok, and YouTube Shorts who want free local outlier badges in Chrome, board-level Ask chat, niche-wide Deep Search, and native MCP inside their own Claude/Cursor setup.",
+      right: "TikTok-only creators who want a dedicated TikTok Chrome research extension and a built-in TikTok chat interface (Snowchat) without needing Instagram Reels, YouTube Shorts, or external MCP clients.",
+      conthunt: "Best when you want both in-browser board chat (Ask) and open hosted MCP across Instagram Reels, TikTok, and YouTube Shorts.",
+    },
+    comparisonRows: [
+      {
+        dimension: "Platform coverage",
+        left: "Instagram Reels & TikTok in Chrome extension; TikTok, Instagram Reels & YouTube Shorts in web app & MCP",
+        right: "TikTok-focused Chrome extension and web workspace (no Instagram Reels or YouTube Shorts)",
+        conthunt: "Spot formats breaking out on TikTok and cross-check Instagram Reels & YouTube Shorts in one tool",
+      },
+      {
+        dimension: "Free in-browser outlier spotting",
+        left: "Free 2x+ median outlier badges, Top 3 highlights, and creator stats on Instagram Reels & TikTok with no account required",
+        right: "Account-based TikTok research workflow; verify current free/trial limits on Snowball's site",
+        conthunt: "Zero-signup local outlier lens runs immediately on both Instagram and TikTok grids",
+      },
+      {
+        dimension: "AI chat over saved videos",
+        left: "Ask tab inside the Chrome side panel + ContHunt web chat with video citations",
+        right: "Snowchat ('Claude for TikTok') built specifically for chatting over saved TikTok research",
+        conthunt: "Matches board-level AI chat while also letting you use your own Claude/Cursor client via MCP",
+      },
+      {
+        dimension: "Bring-your-own AI agent (MCP)",
+        left: "Hosted MCP server (https://mcp.conthunt.app/mcp) + official Agent Skill + SQL reads over saved boards",
+        right: "Built-in Snowchat web interface; not positioned around a hosted MCP server for external agents",
+        conthunt: "Plug saved Reels, TikToks, and transcripts straight into Claude, Cursor, Codex, or automations",
+      },
+      {
+        dimension: "Video breakdown depth",
+        left: "Opening hook, why it works, beat-by-beat timeline, and full transcript in the side panel (already-analyzed clips open free)",
+        right: "TikTok research capture, script/pattern extraction, and Snowchat Q&A",
+        conthunt: "Upfront credit cost shown before clicking Analyze; synced across Chrome, web, and MCP",
+      },
+      {
+        dimension: "Pricing transparency (Dec 2026)",
+        left: "Free Chrome outlier lens; Pro $25/mo billed yearly ($29/mo monthly), Creator $63/mo yearly, Research $119/mo yearly, 7-day free trial",
+        right: "Subscription SaaS tiers; verify live USD plans directly on Snowball's website",
+        conthunt: "Published pricing with 7-day free trial and zero extra fee for hosted MCP",
+      },
+    ],
+    pricingNote:
+      "Verified on 2026-12-04: ContHunt's Chrome extension outlier lens is $0 with no account required, and paid plans start at $25/mo billed yearly ($29/mo monthly) with a 7-day free trial and hosted MCP included. Confirm current Snowball tier pricing and trial limits directly on Snowball's website.",
+    whereContHuntFits:
+      "If you love the idea of saving outlier clips while browsing and chatting with an AI over your swipe file — like Snowball's Snowchat — but you publish on Instagram Reels or YouTube Shorts too, or you already live in Claude/Cursor and want direct MCP access instead of a closed chat box, ContHunt gives you both the in-browser Ask side panel and an open hosted MCP server across all three short-form platforms.",
+    faqs: [
+      {
+        question: "Does Snowball work on Instagram Reels or YouTube Shorts?",
+        answer:
+          "Snowball is built around TikTok research and Snowchat. If your workflow spans Instagram Reels or YouTube Shorts alongside TikTok, ContHunt supports both Instagram Reels and TikTok in its Chrome extension plus YouTube Shorts in its web app and MCP server.",
+      },
+      {
+        question: "Does ContHunt have an AI chat over saved videos like Snowchat?",
+        answer:
+          "Yes. ContHunt's Chrome side panel includes an Ask tab that chats across any saved board with video citations, and every saved board is also accessible directly inside Claude, Cursor, or Codex through ContHunt's hosted MCP server.",
+      },
+      {
+        question: "Can I spot TikTok outliers with ContHunt without creating an account?",
+        answer:
+          "Yes. Install the ContHunt Chrome Extension from the Chrome Web Store to see settled-median 2x+ outlier badges, Top 3 highlights, and creator stats locally on TikTok and Instagram Reels without signing in.",
+      },
+      {
+        question: "Why does MCP matter if a tool already has built-in chat?",
+        answer:
+          "Built-in chat is convenient inside one tab, whereas MCP lets your existing Claude, Cursor, or Codex agent combine your ContHunt boards and transcripts with your own brand guidelines, past scripts, product docs, and content calendar.",
+      },
+    ],
+    relatedSlugs: ["conthunt-vs-sortfeed", "conthunt-vs-virlo", "conthunt-vs-shortimize"],
   },
 ] as const;
 

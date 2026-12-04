@@ -190,3 +190,5 @@ If the demo cannot name a source, do not put the chart in front of a client. Pai
 Build the three lists first, then check the content-competitor set against the video you plan to film. [Get started]({{GET_STARTED_URL}}) with a search across TikTok, Reels, and Shorts for the niches those content competitors already occupy.
 
 For agent workflows, see the [ContHunt MCP integration](/docs/integrations/mcp).
+
+> **Spot outlier Reels as you browse:** Install the free [ContHunt Chrome Extension](/chrome-extension) ([Chrome Web Store](https://chromewebstore.google.com/detail/conthunt/olihnohflcccdaoadmoifeeoeohfdiif)) to see local 2×+ outlier badges, Top 3 highlights, and settled-median creator stats directly on Instagram Reels and TikTok profiles — no account required.

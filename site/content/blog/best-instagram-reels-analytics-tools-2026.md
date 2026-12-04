@@ -4,7 +4,7 @@ slug: best-instagram-reels-analytics-tools-2026
 seoTitle: "8 Best Instagram Reels Analytics Tools (2026)"
 excerpt: "Compare 8 Instagram Reels analytics tools in 2026 for hook research, grid sorting, client reporting, and creator vetting with verified pricing."
 date: "2026-11-24"
-updated: "2026-11-24"
+updated: "2026-12-04"
 category: Guides
 readingMinutes: 11
 author: "Nirmal & ContHunt Research Team"
@@ -60,7 +60,7 @@ Why ContHunt fits 2026 Reels workflows:
 
 - **Cross-platform early warning:** Our [2026 viral threshold study](/blog/how-many-views-is-viral-tiktok-reels-shorts-2026) showed TikTok’s top-10% ceiling (**202,504 views**) sits 2.6× higher than Instagram Reels (**78,858 views**), meaning creative patterns frequently prove themselves on TikTok before reaching Reels. Searching all three platforms together lets your team adapt proven formats faster.
 - **Built-in MCP server for Claude, Cursor, and Codex:** Every paid ContHunt plan includes hosted MCP access (`https://mcp.conthunt.app/mcp`; see [MCP docs](/docs/integrations/mcp)) so an AI agent can pull top Reels in your niche, inspect saved boards with SQL, and draft hook briefs automatically.
-- **Free public starting points:** Browse 20 live public categories on [Viral Now](/viral-now) or score any Reel against our 2026 Reels medians (**3,068 views**, **5.20% like-to-view**, **0.22% comment-to-view**) in our free [Instagram Engagement Rate Calculator](/tools/instagram-engagement-rate-calculator).
+- **Free Chrome extension & public starting points:** Install the free [ContHunt Chrome Extension](/chrome-extension) ([Chrome Web Store](https://chromewebstore.google.com/detail/conthunt/olihnohflcccdaoadmoifeeoeohfdiif)) for local 2×+ outlier badges, Top 3 highlights, and creator stats directly on Instagram Reels and TikTok profiles (no account required; sign in for 0-fetch-credit Instagram saves, AI hook breakdowns, and board chat). You can also browse 20 live public categories on [Viral Now](/viral-now) or score any Reel against our 2026 Reels medians (**3,068 views**, **5.20% like-to-view**, **0.22% comment-to-view**) in our free [Instagram Engagement Rate Calculator](/tools/instagram-engagement-rate-calculator).
 
 **Pricing (Nov 2026):** Pro **$25/mo billed yearly** ($29/mo monthly; 2,000 Hunt + 6,000 AI credits, MCP included); Creator **$63/mo yearly** ($79/mo monthly); Research **$119/mo yearly** ($149/mo monthly); **7-day free trial** on every plan.
 
@@ -76,7 +76,7 @@ Open any public Instagram profile, click SortFeed, and sort that account’s Ree
 
 **Pricing (Nov 2026):** Free Chrome extension with post-sort limits; paid tiers unlock deeper profile sorting, exports, and SortFeed MCP — verify current prices on SortFeed’s website.
 
-**Honest caveats:** Sorting one profile at a time misses breakout Reels from small creators you do not know yet, and all-time view sorts resurface stale 2024 clips unless you explicitly restrict to recent posts. Compare cross-platform options in our [Virlo & SortFeed alternatives guide](/blog/virlo-alternatives).
+**Honest caveats:** The free tier is capped at 25 posts (or 7 days), sorting one profile at a time misses breakout Reels from small creators you do not know yet, and all-time view sorts resurface stale clips unless restricted to recent medians. Compare head to head in [ContHunt vs SortFeed](/compare/conthunt-vs-sortfeed) or read our [Virlo & SortFeed alternatives guide](/blog/virlo-alternatives).
 
 ---
 

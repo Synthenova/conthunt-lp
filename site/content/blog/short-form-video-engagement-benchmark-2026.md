@@ -176,6 +176,7 @@ A manual spot-check of 10 sampled captions confirmed apparent English text and n
 Static benchmarks tell you whether a metric is normal or an outlier; your next step is inspecting the actual opening hooks, pacing, and visual patterns inside the top-decile videos for your exact category.
 
 - **Check a single video or batch of 3–10 posts right now:** Use the free [TikTok Engagement Rate Calculator](/tools/tiktok-engagement-rate-calculator) or [Instagram Engagement Rate Calculator](/tools/instagram-engagement-rate-calculator).
+- **Spot 2×+ outliers directly on Instagram Reels & TikTok profiles:** Install the free [ContHunt Chrome Extension](/chrome-extension) ([Chrome Web Store](https://chromewebstore.google.com/detail/conthunt/olihnohflcccdaoadmoifeeoeohfdiif)) for local outlier badges and creator stats with no account required.
 - **Browse top public clips across 20 categories:** Open [ContHunt Viral Now](/viral-now) (free, no sign-up).
 - **Automate cross-platform hook & outlier research:** Connect Claude, Cursor, or Codex directly to ContHunt via our [hosted MCP server](/docs/integrations/mcp) or [compare ContHunt plans and 7-day free trial options](/pricing).
 

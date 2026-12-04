@@ -198,3 +198,5 @@ These practices are a production loop, not a hack. Clear promise, fast hook, rea
 [Get started]({{GET_STARTED_URL}}) with a pass over public videos in one niche, write the promise each winner makes, and film one version you can actually review next week.
 
 Before setting targets for your next batch, check the medians in our [2026 short-form video engagement benchmark](/blog/short-form-video-engagement-benchmark-2026), run quick checks with the free [TikTok](/tools/tiktok-engagement-rate-calculator) and [Instagram engagement rate calculators](/tools/instagram-engagement-rate-calculator), or review [ContHunt pricing](/pricing).
+
+> **Spot outlier Reels as you browse:** Install the free [ContHunt Chrome Extension](/chrome-extension) ([Chrome Web Store](https://chromewebstore.google.com/detail/conthunt/olihnohflcccdaoadmoifeeoeohfdiif)) to see local 2×+ outlier badges, Top 3 highlights, and settled-median creator stats directly on Instagram Reels and TikTok profiles — no account required.

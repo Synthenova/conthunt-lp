@@ -4,7 +4,7 @@ slug: best-viral-video-research-tools-2026
 seoTitle: "Best Viral Video Research Tools (2026): Cross-Platform Guide"
 excerpt: "Compare the best viral video research tools for TikTok, Instagram Reels, and YouTube Shorts in 2026, with verified pricing, MCP access, and honest caveats."
 date: "2026-11-24"
-updated: "2026-11-24"
+updated: "2026-12-04"
 category: Guides
 readingMinutes: 12
 author: "Nirmal & ContHunt Research Team"
@@ -58,7 +58,7 @@ What sets ContHunt apart in 2026 is how cleanly it pairs human research with AI 
 
 - **Cross-platform coverage on day one:** One workspace covers TikTok, Instagram Reels, and YouTube Shorts (plus long-form YouTube video analysis), letting you spot a format breaking out on TikTok before it saturates Reels or Shorts.
 - **Hosted MCP server included on every paid plan:** Connect Claude Code, Cursor, Claude Desktop, or Codex to `https://mcp.conthunt.app/mcp` with zero add-on fee (see our [MCP integration guide](/docs/integrations/mcp)). Your agent can query saved boards via SQL, run new searches, pull creator profiles, or kick off Deep Search investigations directly.
-- **Public proof you can inspect for free:** Before signing up, browse live niche winners on [ContHunt Viral Now](/viral-now) across 20 categories or download our raw [1,500-video 2026 benchmark dataset](/blog/short-form-video-engagement-benchmark-2026).
+- **Free Chrome extension + public proof:** Spot 2×+ outlier Instagram Reels and TikToks locally in Chrome with no account via the [ContHunt Chrome Extension](/chrome-extension) ([Chrome Web Store](https://chromewebstore.google.com/detail/conthunt/olihnohflcccdaoadmoifeeoeohfdiif)), save clips to boards, and inspect AI hook/timeline breakdowns in the side panel — or browse live niche winners on [ContHunt Viral Now](/viral-now) and our [1,500-video 2026 benchmark dataset](/blog/short-form-video-engagement-benchmark-2026).
 
 **Pricing (Nov 2026):** Pro **$25/mo billed yearly** ($29/mo monthly; 2,000 Hunt credits + 6,000 AI credits, 2 daily agents, MCP included); Creator **$63/mo yearly** ($79/mo monthly; 6,000 Hunt + 17,000 AI credits, frontier models); Research **$119/mo yearly** ($149/mo monthly; 14,000 Hunt + 33,500 AI credits, 25 daily agents). Every plan starts with a **7-day free trial**.
 
@@ -98,7 +98,7 @@ SortFeed removes the biggest annoyance of native social apps: Instagram and TikT
 
 **Pricing (Nov 2026):** Free Chrome extension with post-sort caps; paid plans unlock full profile sorting, exports, and SortFeed MCP — verify current tier prices on SortFeed’s website.
 
-**Honest caveats:** Profile-by-profile sorting only shows accounts you already know to visit, and sorting an entire archive by raw views surfaces outdated 2024–2025 viral flukes unless you filter by recency and compare against recent medians.
+**Honest caveats:** The free tier caps sorting at the latest 25 posts (or 7 days), profile-by-profile sorting only shows accounts you already know to visit, and raw view sorts surface outdated clips unless you filter by recent medians. Compare both extensions in [ContHunt vs SortFeed](/compare/conthunt-vs-sortfeed) or see our [best Reels & TikTok outlier Chrome extensions guide](/blog/best-instagram-reels-tiktok-outlier-chrome-extensions).
 
 ---
 
@@ -154,7 +154,7 @@ When your question is *"Which collagen gummy or kitchen gadget is selling best o
 
 - **You publish across TikTok, Instagram Reels, and YouTube Shorts (or use Claude/Cursor/Codex):** Start with **ContHunt** ($25/mo yearly with hosted MCP included) or test **Virlo** ($49/mo) side by side during both 7-day trials.
 - **You track a fixed list of 50+ known competitor accounts for client reports:** Test **Shortimize** ($99–$249/mo).
-- **You only want to sort 3–5 competitor profiles inside Chrome:** Start with **SortFeed**.
+- **You want free outlier badges on Instagram Reels & TikTok inside Chrome:** Start with the free [ContHunt Chrome Extension](/chrome-extension) (no account required, no 25-post cap), or use **SortFeed** if you specifically need Facebook/YouTube grid sorting or Google Sheets exports.
 - **You only publish on YouTube (especially long-form + Shorts packaging):** Compare **1of10** ($15–$69/mo yearly) and **ViewStats** ($39.99–$49.99/mo).
 - **You buy Meta/TikTok ads and need ad-longevity swipe files:** Use **Foreplay** ($49+/mo yearly).
 - **You sell on TikTok Shop and need estimated GMV & affiliate rosters:** Compare **Kalodata** and **FastMoss**.

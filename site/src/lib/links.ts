@@ -36,6 +36,8 @@ export const BLOG_URL = `${SITE_URL}/blog`;
 export const MCP_DOCS_URL = `${SITE_URL}/docs/integrations/mcp`;
 /** Hosted MCP server URL users paste into their client. */
 export const MCP_SERVER_URL = "https://mcp.conthunt.app";
+/** ContHunt Chrome Web Store listing. */
+export const CHROME_EXTENSION_URL = "https://chromewebstore.google.com/detail/conthunt/olihnohflcccdaoadmoifeeoeohfdiif";
 
 /** Legal. */
 export const PRIVACY_URL = `${SITE_URL}/privacy`;
@@ -56,6 +58,7 @@ export const ROUTES = {
   viralNow: "/viral-now",
   resources: "/resources",
   tools: "/tools",
+  chromeExtension: "/chrome-extension",
   integrations: "/integrations",
   compare: "/compare",
   data: "/data",

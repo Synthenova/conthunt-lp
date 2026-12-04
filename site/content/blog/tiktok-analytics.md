@@ -168,3 +168,5 @@ The table above is an illustrative decision, restated as a rule rather than a ne
 TikTok analytics matters when it changes the next upload. Sort the last 7 days by completion, rewatches, and shares. Name the pattern those posts share. Leave the biggest view count in the denominator where it belongs. When the question moves from your account to the public feed, search that question. [Get started]({{GET_STARTED_URL}}) there, instead of forcing TikTok analytics to describe videos you do not own.
 
 To compare your public engagement numbers against 1,500 short-form videos across TikTok, Reels, and Shorts, see our [2026 short-form video engagement benchmark](/blog/short-form-video-engagement-benchmark-2026).
+
+> **Spot outlier TikToks right on any profile:** Install the free [ContHunt Chrome Extension](/chrome-extension) ([Chrome Web Store](https://chromewebstore.google.com/detail/conthunt/olihnohflcccdaoadmoifeeoeohfdiif)) to see local 2×+ outlier badges, Top 3 highlights, and settled-median creator stats on TikTok and Instagram Reels — no account required.

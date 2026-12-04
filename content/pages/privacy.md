@@ -1,11 +1,11 @@
 ---
 title: "Privacy Policy"
 description: "Read the ContHunt Privacy Policy from Synthenova Enterprises LLP covering data collection, cookies, retention, and user privacy rights."
-updated: "2026-12-02"
+updated: "2026-12-04"
 ---
 ## Privacy Policy (conthunt)
 
-**Last Updated: December 2, 2026**
+**Last Updated: December 4, 2026**
 
 This Privacy Policy explains how **Synthenova Enterprises LLP** (“**Synthenova**,” “**Company**,” “**we**,” “**us**,” “**our**”) collects, uses, discloses, stores, and protects information when you access or use **conthunt** (the “**App**,” “**Service**,” “**Platform**”) available at **[https://conthunt.app](https://conthunt.app)**, including our websites, APIs, and related services.
 
@@ -218,20 +218,20 @@ conthunt may help you discover and analyze content from public sources (e.g., so
 
 ## 9) ContHunt Chrome Extension
 
-This section covers the ContHunt extension for Google Chrome (the “**Extension**”). The Extension works on supported video sites, which today means Instagram. If we add support for another video site, this section applies to that site in the same way.
+This section covers the ContHunt extension for Google Chrome (the “**Extension**”). The Extension works on supported video sites, which today means Instagram and TikTok. If we add support for another video site, this section applies to that site in the same way.
 
 ### 9.1 Features That Run Only in Your Browser
 
-Outlier badges, creator stats, and the niche benchmark work without an account. The Extension calculates them in your browser from the page you are viewing. These features send nothing to ContHunt.
+Outlier badges, top-three video highlights, and creator stats work without an account on both Instagram Reels and TikTok. The Extension calculates them locally in your browser from the page you are viewing. These features send nothing to ContHunt.
 
 ### 9.2 What the Extension Sends When You Sign In and Act
 
 The Extension sends data to ContHunt only after you sign in, and only for an action you choose:
 
 * **Sign-in:** When you connect the Extension to your ContHunt account, ContHunt issues sign-in tokens. The Extension stores them in Chrome storage on your device and sends them with each request so ContHunt knows which account the request is for.
-* **Save:** For the video you choose, the Extension sends the video’s page address, its public page details (creator handle, caption, and cover image address), and the addresses of the video and audio files your browser already loaded for it. ContHunt uses these to store a copy of the video in your Inbox or on the board you pick.
-* **Fetch:** If your browser has not loaded the video, you can ask ContHunt to fetch it for one credit. The Extension sends the video’s page address, and ContHunt retrieves the video.
-* **Analyze:** The Extension asks ContHunt to analyze a video you saved. ContHunt stores the analysis in your account.
+* **Save (Instagram):** For an Instagram video you choose to save, the Extension sends the video’s page address, its public page details (creator handle, caption, and cover image address), and the addresses of the video and audio files your browser already loaded for it (0 fetch credits). ContHunt uses these to store a copy of the video in your Inbox or on the board you pick.
+* **Fetch (TikTok and unplayed videos):** On TikTok, or on Instagram if your browser has not loaded the video, you can ask ContHunt to fetch it for one search credit (shown on the button before you click). The Extension sends the video’s page address, and ContHunt retrieves the video.
+* **Analyze:** The Extension asks ContHunt to analyze a video you saved. ContHunt stores the analysis (hook, why it works, timeline, and transcript) in your account.
 * **Ask:** The Extension sends your question, and the board it is about, to ContHunt’s chat.
 * **Collect:** When you start a collect run from the side panel, the Extension scrolls your Instagram feed and saves the videos that play, up to the number you set. If you turn on “Also analyze,” it analyzes them too. It sends each video as described under Save.
 
@@ -239,7 +239,7 @@ ContHunt stores and processes this data as described in the rest of this Privacy
 
 ### 9.3 How the Extension Uses Network Access
 
-To save a video without a paid download, the Extension observes the requests your browser makes to Instagram’s media servers while you play videos (Chrome’s “webRequest” permission). It uses them only to find the video file for a video you choose to save. It keeps these addresses in memory and sends them to ContHunt only for a video you save.
+To save an Instagram video without a paid download, the Extension observes the requests your browser makes to Instagram’s media servers while you play videos (Chrome’s “webRequest” permission). It uses them only to find the video file for a video you choose to save. It keeps these addresses in memory and sends them to ContHunt only for a video you save.
 
 The Extension does not modify or block any request. It does not record or send your browsing history.
 
@@ -247,7 +247,7 @@ The Extension does not modify or block any request. It does not record or send y
 
 The Extension stores the following in Chrome storage on your device:
 
-* Your settings, such as which overlays to show and the niche you picked for the benchmark
+* Your settings, such as which overlays to show
 * Your ContHunt sign-in tokens
 * A cache of the videos you saved: their ContHunt IDs, status, page address, creator handle, caption, cover image address, and the boards you added them to
 * The ID of the ContHunt chat for each board you asked about

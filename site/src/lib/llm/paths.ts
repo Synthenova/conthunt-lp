@@ -21,6 +21,7 @@ const STATIC_DOCUMENTS = new Set([
   "/viral-now",
   "/resources",
   "/tools",
+  "/chrome-extension",
   "/tools/tiktok-engagement-rate-calculator",
   "/tools/instagram-engagement-rate-calculator",
 ]);
